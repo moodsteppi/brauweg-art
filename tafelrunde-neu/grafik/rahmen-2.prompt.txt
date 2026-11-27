@@ -1,0 +1,5 @@
+Use your image generation tool to create exactly ONE image. Do not run shell commands and do not read files, just generate. The attached image is the style reference for rendering (materials, light, colours, friendliness).
+
+Subject: an ornamental PORTRAIT card frame for a unit card in a mobile game, 704x1024 (ratio 11:16). Only the frame border, about 7 % of the width thick, rounded corners, a small gem at the top centre and a small plaque area at the bottom centre (empty, no text). The ENTIRE inner area of the card is fully TRANSPARENT (alpha 0) — nothing inside the border. Material: bright polished silver with a small blue gem. Real transparent background and transparent centre with alpha channel, no checkerboard, no text, no letters.
+
+Style: match the attached reference in rendering, stylized 3D game art, glossy, no black outline.

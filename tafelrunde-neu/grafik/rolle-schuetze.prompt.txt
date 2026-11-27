@@ -1,0 +1,5 @@
+Use your image generation tool to create exactly ONE image. Do not run shell commands and do not read files, just generate. The attached image is the style reference for rendering (materials, light, colours, friendliness).
+
+Subject: a game icon / effect sprite: a small wooden bow with an arrow, diagonal. Bold, simple, readable at 32 pixels. Square 1024x1024.
+
+Style: match the attached Brauweg knight penguin reference in rendering — stylized 3D-rendered mobile game art, rounded modelled shapes with real volume, soft gradients, glossy highlights, one light source from the top left, no black outline, not flat vector, not photorealistic. Original design for our own game. Real transparent background with alpha channel — no checkerboard, no ground, no cast floor shadow, no text, no letters, no numbers, no logo, no frame, no UI. One single object, centered, fully visible with a small margin.
