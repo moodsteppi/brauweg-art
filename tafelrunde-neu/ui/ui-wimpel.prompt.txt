@@ -1,0 +1,5 @@
+Use your image generation tool to create exactly ONE image. Do not run shell commands and do not read files, just generate. The attached image shows UI pieces of our game (dark polished wood with brass and gold trim, rivets, soft highlights). Match exactly that material, colour palette, lighting and level of detail.
+
+Subject: A horizontal cloth banner ribbon with forked ends for a team name, ratio about 4:1 (e.g. 1024x256): rich deep red fabric with thin gold edge stitching and soft folds, hanging from a small brass rod at the top, plain and EMPTY in the middle for a name.
+
+Style: hand-painted stylized mobile game UI asset, crisp clean edges, readable at small size, warm light from the top left, subtle drop shadow inside the asset only. Original design for our own game. Real TRANSPARENT background with alpha channel — no checkerboard, no scene, no floor. No text, no letters, no numbers, no logo, no icons unless asked. One single asset, centered, filling the canvas with a small margin, viewed straight from the front (flat UI element, no perspective).

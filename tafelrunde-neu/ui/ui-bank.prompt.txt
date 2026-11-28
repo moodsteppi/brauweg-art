@@ -1,0 +1,5 @@
+Use your image generation tool to create exactly ONE image. Do not run shell commands and do not read files, just generate. The attached image shows UI pieces of our game (dark polished wood with brass and gold trim, rivets, soft highlights). Match exactly that material, colour palette, lighting and level of detail.
+
+Subject: A long horizontal wooden weapon rack / bench shelf seen straight from the front, very wide ratio about 7:1 (e.g. 1536x220): one thick dark polished wooden plank with brass corner caps and rivets, the top surface slightly visible, two small iron brackets underneath. No objects on it. Plain and continuous so it can be stretched in width.
+
+Style: hand-painted stylized mobile game UI asset, crisp clean edges, readable at small size, warm light from the top left, subtle drop shadow inside the asset only. Original design for our own game. Real TRANSPARENT background with alpha channel — no checkerboard, no scene, no floor. No text, no letters, no numbers, no logo, no icons unless asked. One single asset, centered, filling the canvas with a small margin, viewed straight from the front (flat UI element, no perspective).
