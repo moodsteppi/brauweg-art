@@ -1,0 +1,5 @@
+Use your image generation tool to create exactly ONE image. Do not run shell commands and do not read files, just generate. The FIRST attached image is the style reference (our own BroweGGames knight penguin). The SECOND attached image is the front view of a cute pirate penguin spectator figure for a stylized 3D minigolf game.
+
+Task: paint the SAME character seen exactly from BEHIND (camera rotated 180 degrees around it, same height, same distance, straight orthographic-like view). Same size and position in the frame, same proportions, same mirrored silhouette, same lighting and rendering style, same pose. From behind we see: the back of the red bandana with white polka dots and its knot with two short hanging tails, the dark navy back of the head and body, the backs of the flippers, the orange feet peeking out at the bottom, a short tail. No face, no eye patch, no belly visible.
+
+Real transparent background with alpha channel. No checkerboard, no ground, no cast floor shadow, no text, no logo, no frame, no UI. One single character, centered. Square 1024x1024.

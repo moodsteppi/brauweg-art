@@ -1,0 +1,25 @@
+# 3D-Teile des Kurses Piratenbucht mit ihren Schaltern fuer teil.sh, in der
+# Reihenfolge, in der modelle.sh sie abarbeitet. Eine Zeile je Teil.
+# Zuerst, was IN der Bahn steht und der Blickfang, dann die Kulisse.
+#
+# Steht IN der Bahn und wird von allen Seiten gesehen; drehsymmetrisch, also
+# reicht das gespiegelte Konzept fuer die Rueckseite.
+poller --dreiecke 8000 --max-kb 450
+# Modul der Bahnmauer: beide Laengsseiten gleich, Laenge 2,0
+plankenwand --ausrichten --normiere breite --mass 2.0
+schiffswrack --dreiecke 10000 --max-kb 600
+# Kulisse hinter der Bahn, breiter als hoch: auf BREITE 1,0 normiert
+felswand --ausrichten --normiere breite --dreiecke 8000 --max-kb 500
+palme
+strandhuette --ausrichten --dreiecke 8000 --max-kb 500
+ruderboot
+schatztruhe --ausrichten
+faesser
+kisten --ausrichten
+anker
+steuerrad
+fischernetz
+laterne
+wegweiser
+# Figur: nur um die Bildansicht suchen, hinten TripoSR statt Spiegelbild
+zuschauer --azimut vorn --ansicht konzept/zuschauer-hinten.png:180:0

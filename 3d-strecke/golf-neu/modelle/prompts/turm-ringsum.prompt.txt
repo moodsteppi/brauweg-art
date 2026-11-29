@@ -1,0 +1,5 @@
+Use your image generation tool to create exactly ONE image. Do not run shell commands and do not read files, just generate. The attached image shows a castle tower from our own game.
+
+Recreate this exact image with ONE change: the tower has NO door and NO window. Where the door, its stone arch, the window, its stone arch and the wooden window sill were, the wall simply continues with the same rounded cream and sand coloured stone blocks in the same pattern, size and style as the rest of the wall.
+
+Everything else stays exactly as it is: same camera angle, same size and position of the tower in the frame, same silhouette and outline, same battlements in the same places, same red tiled roof with the brass ball, same stone block style, same colours, same soft lighting. Real transparent background with alpha channel. No checkerboard, no ground, no cast shadow, no text, no frame. Square 1024x1024.
