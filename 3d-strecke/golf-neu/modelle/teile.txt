@@ -1,0 +1,34 @@
+# Die 3D-Teile des Kurses "Burghof" mit ihren Schaltern fuer teil.sh, in der
+# Reihenfolge, in der alle.sh sie abarbeitet. Eine Zeile je Teil: <name> [schalter...]
+#
+# Kulisse steht aussen um die Bahn und wird von vorn gesehen: Rueckseite
+# gespiegelt (Vorgabe von faerben.py). Kastenfoermiges wird an den Achsen
+# ausgerichtet (--ausrichten), damit die Fassade genau nach +Z zeigt.
+torhaus --ausrichten --dreiecke 8000 --max-kb 500
+fachwerkhaus --ausrichten --dreiecke 8000 --max-kb 500
+baum
+marktstand --ausrichten
+brunnen
+laterne
+faesser
+heuwagen --ausrichten
+busch
+# Figur: nur um die Bildansicht suchen, hinten TripoSR statt Spiegelbild (sonst zweites Gesicht)
+zuschauer --azimut vorn --rueckseite triposr
+# Kulisse hinter der Bahn, breiter als hoch: auf BREITE 1,0 normiert
+mauerstueck --ausrichten --normiere breite
+# Der Turm steht MITTEN auf der Bahn und wird von allen Seiten gesehen: vorn das
+# Konzept, ringsum dasselbe Bild ohne Tuer und Fenster (konzept/turm-ringsum.png),
+# je ein Viertel weitergedreht. Kein Spiegeln, sonst haette er hinten eine zweite Tuer.
+turm --dreiecke 8000 --max-kb 450 --rueckseite triposr --ansicht konzept/turm-ringsum.png:90:0 --ansicht konzept/turm-ringsum.png:-90:0 --ansicht konzept/turm-ringsum.png:180:0
+# Steht IN der Bahn: beide Laengsseiten gleich (gespiegelt), Laenge 2,0
+bahnmauer --ausrichten --normiere breite --mass 2.0
+# Geriggt, ueber pinguin.sh; der Schalter ist die Dreieckszahl
+golf-pinguin 10000
+# Zusatzkulisse
+blumenbeet
+kisten
+bank --ausrichten
+wegweiser
+strohballen
+zelt

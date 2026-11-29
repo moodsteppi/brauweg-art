@@ -1,0 +1,2 @@
+https://github.com/VAST-AI-Research/TripoSR.git
+107cefdc244c39106fa830359024f6a2f1c78871

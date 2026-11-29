@@ -1,0 +1,24 @@
+# 3D-Teile des Kurses Eisberg mit ihren Schaltern fuer teil.sh, in der
+# Reihenfolge, in der modelle.sh sie abarbeitet. Eine Zeile je Teil.
+# Zuerst, was IN der Bahn steht und der Blickfang, dann die Kulisse.
+#
+# Steht IN der Bahn und wird von allen Seiten gesehen. Hinten bekommt er das
+# gespiegelte Konzept, also eine zweite Tuer - ist beim Iglu-Turm vertretbar;
+# stoert es, eine Ansicht ohne Tuer nachmalen lassen (wie turm-ringsum).
+igluturm --dreiecke 8000 --max-kb 450
+# Modul der Bahnmauer: beide Laengsseiten gleich, Laenge 2,0
+eismauer --ausrichten --normiere breite --mass 2.0
+eistor --ausrichten --dreiecke 10000 --max-kb 600
+# Kulisse hinter der Bahn, breiter als hoch: auf BREITE 1,0 normiert
+eiswand --ausrichten --normiere breite --dreiecke 8000 --max-kb 500
+iglu --dreiecke 8000 --max-kb 500
+tanne
+schneemann
+schlitten --ausrichten
+angelloch
+fischgestell
+eiskristall
+schneehaufen
+laterne
+# Figur: nur um die Bildansicht suchen, hinten TripoSR statt Spiegelbild
+zuschauer --azimut vorn --ansicht konzept/zuschauer-hinten.png:180:0

@@ -1,0 +1,10 @@
+Use your image generation tool to create exactly ONE image. Do not run shell commands and do not read files, just generate.
+
+Two images are attached. Image 1 is a finished in-game screenshot of our own 3D mini golf game BroweGGames (rendering style and world reference). Image 2 is an existing background panorama from the same game: paint a NEW panorama that continues the SAME world in exactly the same style, palette, lighting, sky colours, cloud style, horizon height and layer layout, so both can be placed side by side.
+
+World: a tropical PIRATE COVE at GOLDEN HOUR shortly before sunset, warm and cozy. Landscape format 2:1, same aspect ratio as image 2.
+Layout (same as image 2): bottom ~12% of the image: a continuous dense row of palm crowns and lush tropical beach bushes with a few red hibiscus blossoms running across the whole width, no gaps (it will be hidden behind foreground objects). Above it, up to the horizon: a calm, wide sea with gentle small waves, glowing warm in the evening light. The sea horizon is ONE perfectly straight, level horizontal line at exactly half of the image height, at the same height at the left and the right edge. Upper half: a sunset sky, warm orange and gold near the horizon, pink and soft violet higher up, with big soft orange-pink cumulus clouds and warm atmospheric haze over the water.
+New content for this panel: a long crescent-shaped palm beach on a green tropical island in the middle distance: light sand, many palm trees leaning over the water, two small rowing boats pulled ashore, a short wooden jetty with a lantern, a green jungle hill behind.
+No sun disc in this panel (the sun is outside the picture, but the sky glows the same way).
+
+The left and right edges must be calm (only sea, sky, clouds and the row of palm crowns; nothing cut by the edge). Do not repeat the main motif of image 2. No ground plane in front, no golf lane, no characters, no text, no letters, no UI, no frame, no watermark.
