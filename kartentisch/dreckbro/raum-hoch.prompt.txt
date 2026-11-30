@@ -1,0 +1,11 @@
+Generate ONE image, portrait format 1024x1536, and save it. Use the attached image only as a STYLE reference (bright, painterly, glossy mobile-game illustration, crisp details, rounded friendly shapes). Do not copy its composition, its floating island or its golf course.
+
+Motif: "the muddy bay" - a cheerful snowy polar bay in thaw on a sunny late afternoon, the place where penguins come to get dirty. Color mood: icy blues and whites, warm glossy mud browns, golden sunlight, a pink-orange sky.
+
+Layout (very important, the image is a background behind a card game that is drawn ON TOP of the middle):
+- Top 20% of the image: the far side of the bay, richly detailed: snow-capped icebergs and ice cliffs, a few round igloos, a small wooden fishing hut with a snowy roof, a wooden jetty, the low warm sun and soft clouds.
+- Middle 60% (from 20% to 80% height, full width): a wide, flat, calm frozen bay surface seen from slightly above: smooth light-blue ice with very subtle cracks, a few small shiny mud stains and footprints near the edges. Low detail, no objects in the center. Cards and figures will be placed on top.
+- Left and right edges (outer 10% each side): snow banks with a few icicles, a wooden sled on one side, a bucket of fish on the other, kept small.
+- Bottom 20%: the near shore: snow mixed with glossy warm-brown mud puddles (lots of fun splashes), penguin footprints, a wooden plank walkway, everything cosy and inviting.
+
+Strict rules: no text, no letters, no numbers, no logos anywhere. No people, no animals, no penguins, no characters. No pigs, no farm, no barn. No playing cards. Full bleed painting edge to edge, no border, no frame.
