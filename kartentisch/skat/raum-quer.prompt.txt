@@ -1,0 +1,13 @@
+Generate ONE image, landscape format 1536x1024, and save it. Use the attached image only as a STYLE reference (painterly, rich mobile-game illustration, soft glow, crisp details). Do not copy its composition, its characters or its cards.
+
+Motif: the cozy back room of an old German Skat club (Vereinsheim / Hinterzimmer), wide view of the back wall. Color mood: deep forest green wallpaper with a subtle damask pattern, dark walnut wood paneling, polished brass, cream and warm candle light. Cooler and greener than a beer pub, calm and a bit noble.
+
+Layout (very important, the image is a background behind a game table that will be drawn ON TOP of the center):
+- Top 18%: dark walnut ceiling with one hanging green-glass ceiling lamp with brass fittings glowing in the center and two small wall sconces.
+- Back wall band (from 10% to 45% height): two green cloth pennants with a golden ACORN symbol (German card suit Eichel), a framed antique playing card print showing a Jack figure without letters, a deer antler trophy on a wooden plaque, a wall clock, a long shelf with brass trophy cups.
+- Center (from 30% to 85% height, from 22% to 78% width): calm and dark, low detail: dim far end of the room. It will be covered by the table.
+- Left 20% of the image, full height: a green tiled stove (Kachelofen) with a soft fire glow and a wooden bench.
+- Right 20% of the image, full height: a tall walnut cabinet, a pipe stand, a leather club armchair and a small round side table with a brass candle holder.
+- Bottom 15%: dark parquet floor.
+
+Strict rules: no text, no letters, no numbers, no logos anywhere. No people, no animals, no penguins, no characters. No table in the center, no playing cards. Full bleed painting edge to edge, no border, no frame.
