@@ -3,7 +3,7 @@
 Originale der Grafiken für den neuen Kartentisch im Hauptrepo
 (`packages/client/src/kartentisch/`, Doku: `docs/ASSETS-KARTENTISCH.md`).
 
-Je Spiel (`doko`, `skat`, `cambio`) und für `gemeinsam` (Siegertreppchen):
+Je Spiel (`doko`, `skat`, `cambio`, `zauberer`) und für `gemeinsam` (Siegertreppchen):
 
 - `*.prompt.txt`: der Auftrag an codex. Stilvorlage war jeweils `public/hub/banner-<spiel>.webp`.
 - `*.png`: das gelieferte Bild in voller Auflösung, so wie codex es gemalt hat.
