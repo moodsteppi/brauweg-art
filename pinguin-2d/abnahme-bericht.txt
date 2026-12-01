@@ -1,0 +1,31 @@
+Datei                      Maß        Alpha  Ecken  WebP900q88
+OK  basis/daumen.png         1200x1500  ja    leer   46 kB
+OK  basis/jubeln.png         1200x1500  ja    leer   46 kB
+OK  basis/lachen.png         1200x1500  ja    leer   43 kB
+OK  basis/schneeball.png     1200x1500  ja    leer   50 kB
+OK  basis/stand.png          1200x1500  ja    leer   47 kB
+OK  basis/tanzen.png         1200x1500  ja    leer   48 kB
+OK  basis/verbeugen.png      1200x1500  ja    leer   44 kB
+OK  basis/winken.png         1200x1500  ja    leer   47 kB
+OK  eisvogel/jubeln.png      1200x1500  ja    leer   57 kB
+OK  eisvogel/stand.png       1200x1500  ja    leer   54 kB
+OK  eisvogel/winken.png      1200x1500  ja    leer   54 kB
+OK  jonas/jubeln.png         1200x1500  ja    leer   62 kB
+OK  jonas/stand.png          1200x1500  ja    leer   63 kB
+OK  jonas/winken.png         1200x1500  ja    leer   64 kB
+OK  lea/jubeln.png           1200x1500  ja    leer   68 kB
+OK  lea/stand.png            1200x1500  ja    leer   69 kB
+OK  lea/winken.png           1200x1500  ja    leer   66 kB
+OK  mia/jubeln.png           1200x1500  ja    leer   66 kB
+OK  mia/stand.png            1200x1500  ja    leer   70 kB
+OK  mia/winken.png           1200x1500  ja    leer   71 kB
+OK  robin/jubeln.png         1200x1500  ja    leer   96 kB
+OK  robin/stand.png          1200x1500  ja    leer   100 kB
+OK  robin/winken.png         1200x1500  ja    leer   104 kB
+OK  teile/brille.png         1200x1500  ja    leer   20 kB
+OK  teile/kappe.png          1200x1500  ja    leer   17 kB
+OK  teile/muenze.png         1200x1500  ja    leer   9 kB
+OK  tom/jubeln.png           1200x1500  ja    leer   71 kB
+OK  tom/stand.png            1200x1500  ja    leer   73 kB
+OK  tom/winken.png           1200x1500  ja    leer   70 kB
+Alle Dateien bestehen die technische Prüfung.

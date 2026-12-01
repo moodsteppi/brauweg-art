@@ -1,0 +1,4 @@
+basis/stand        Füße y=1410 (Soll 1410, +0)  oben y=160  x 99–1007 S=1.142
+teile/kappe        Fläche x 200–906, y 96–448  S=1.142 Abw.=9.8
+teile/brille       Fläche x 239–899, y 479–750  S=1.142 Abw.=10.4
+teile/muenze       Fläche x 432–713, y 802–995  S=1.142 Abw.=3.8

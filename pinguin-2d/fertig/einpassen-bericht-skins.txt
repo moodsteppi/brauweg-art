@@ -1,0 +1,19 @@
+basis/stand        Füße y=1410 (Soll 1410, +0)  oben y=160  x 99–1007 S=1.142
+eisvogel/stand     Füße y=1410 (Soll 1410, +0)  oben y=16  x 162–1078 S=1.133 (verkleinert für Kopfbedeckung)
+eisvogel/winken    Füße y=1410 (Soll 1410, +0)  oben y=16  x 151–1052 S=1.156 (verkleinert für Kopfbedeckung)
+eisvogel/jubeln    Füße y=1410 (Soll 1410, +0)  oben y=16  x 107–1137 S=1.166 (verkleinert für Kopfbedeckung)
+robin/stand        Füße y=1410 (Soll 1410, +0)  oben y=70  x 168–1074 S=1.136
+robin/winken       Füße y=1410 (Soll 1410, +0)  oben y=41  x 138–1071 S=1.198
+robin/jubeln       Füße y=1410 (Soll 1410, +0)  oben y=16  x 117–1125 S=1.175
+mia/stand          Füße y=1410 (Soll 1410, +0)  oben y=161  x 163–1071 S=1.136
+mia/winken         Füße y=1410 (Soll 1410, +0)  oben y=146  x 127–1077 S=1.153
+mia/jubeln         Füße y=1410 (Soll 1410, +0)  oben y=169  x 131–1113 S=1.130
+tom/stand          Füße y=1410 (Soll 1410, +0)  oben y=67  x 175–1068 S=1.113
+tom/winken         Füße y=1410 (Soll 1410, +0)  oben y=83  x 123–1053 S=1.202
+tom/jubeln         Füße y=1410 (Soll 1410, +0)  oben y=97  x 97–1155 S=1.191
+lea/stand          Füße y=1410 (Soll 1410, +0)  oben y=75  x 192–1040 S=1.062 (verkleinert für Kopfbedeckung)
+lea/winken         Füße y=1410 (Soll 1410, +0)  oben y=43  x 194–1020 S=1.094 (verkleinert für Kopfbedeckung)
+lea/jubeln         Füße y=1410 (Soll 1410, +0)  oben y=51  x 180–1061 S=1.035 (verkleinert für Kopfbedeckung)
+jonas/stand        Füße y=1410 (Soll 1410, +0)  oben y=16  x 168–1147 S=1.141 (verkleinert für Kopfbedeckung)
+jonas/winken       Füße y=1410 (Soll 1410, +0)  oben y=15  x 159–1121 S=1.146 (verkleinert für Kopfbedeckung)
+jonas/jubeln       Füße y=1410 (Soll 1410, +0)  oben y=52  x 114–1141 S=1.112 (verkleinert für Kopfbedeckung)
