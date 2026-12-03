@@ -1,0 +1,11 @@
+Generate ONE image, landscape 1536x1024, and save it. Use the attached image only as a STYLE reference for the penguin character (soft, round, toy-like 3D render, glossy, friendly, light from the top left). Do not copy its cap, glasses or medallion.
+
+Draw the SAME plain penguin three times, side by side in three equal columns, same size, same standing pose (facing the viewer, wings slightly out from the body), all feet on the same line at about 88% of the image height, each penguin about 70% of the image height tall, with clear empty space between them. The penguin wears NOTHING: no cap, no glasses, no medallion, no clothes. Dark navy back and head, white belly and face patch, orange beak and feet.
+
+1. Left column: spotless and clean, almost too tidy, the white belly gleams, a slightly grumpy, annoyed expression.
+2. Middle column: a bit dirty: three or four shiny warm-brown mud splotches on the belly, one on the head, one on a wing; a curious expression. Clearly still mostly clean.
+3. Right column: completely covered in glossy warm-brown mud (around #7a4a22): belly brown, head brown, mud drips from the wings, eyes squeezed shut in pure joy, beak wide open laughing, standing in a small round puddle of mud.
+
+The three stages must be easy to tell apart even when shown tiny (54 px wide).
+Background: perfectly flat solid magenta #FF00FF everywhere around the penguins, no texture, no gradient, no floor, no cast shadows on the background (only the mud puddle under the third penguin).
+Strict rules: no text, no letters, no numbers, no logos. No pigs, no farm.

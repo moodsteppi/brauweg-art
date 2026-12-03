@@ -1,0 +1,16 @@
+Generate ONE image, landscape 1536x1024, and save it. Use the attached image only as a STYLE reference (bright, painterly, glossy mobile-game illustration, soft light from the top left, rounded friendly shapes, icy blues and warm mud browns).
+
+Draw exactly EIGHT separate illustrations for playing-card artwork in a grid of 2 rows x 4 columns. Each illustration is centered in its own cell (each cell is 384 x 512), with at least 8% empty space around it, nothing touching the cell borders or the neighbours:
+Row 1:
+1. A shiny round puddle of warm-brown mud, a big glossy splash flies up out of it.
+2. A curved ice slide that ends in a mud puddle, with a little splash at the end.
+3. A round white snowball flying to the right, with soft motion streaks behind it.
+4. A small grey cloud from which glittering ice pellets and hail rain down.
+Row 2:
+5. A round igloo made of ice blocks seen from the outside, dark round entrance, a little snow on top.
+6. A friendly smiling sun above a block of ice that is melting into a small puddle, drops running down.
+7. A cheeky grey seal with a mischievous grin dragging a small surprised plain penguin along by its flipper (the penguin has no clothes, no cap).
+8. A round emblem for the back of the cards: an ice-blue disc with a white snowflake and a warm-brown mud splash across it, glossy, with a thin gold ring.
+
+Background: perfectly flat solid magenta #FF00FF in all cells and between them, no grid lines, no frames, no texture, no shadows on the background.
+Strict rules: no text, no letters, no numbers, no logos. No pigs, no farm, no lightning bolt.

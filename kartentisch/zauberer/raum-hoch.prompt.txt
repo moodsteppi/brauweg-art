@@ -1,0 +1,11 @@
+Generate ONE image, portrait format 1024x1536, and save it. Use the attached image only as a STYLE reference (painterly, rich mobile-game illustration, magical soft glow, crisp details). Do not copy its composition, its characters or its cards.
+
+Motif: the round observatory room at the top of a wizard's tower at night where friends play a magical card game, seen from a player's seat looking towards the back wall. Color mood: deep indigo and violet, midnight blue, glowing gold and silver, warm candle light, a few magical turquoise sparkles. Clearly magical and different from a pub or a ship.
+
+Layout (very important, the image is a background behind a game table that will be drawn ON TOP of the middle):
+- Top 22% of the image: the curved back wall with a large round window or open dome showing a starry night sky with a crescent moon and a faint milky way, a big brass telescope pointing up through it, a golden orrery (planet model) hanging from the ceiling, floating glowing candles.
+- Middle 56% (from 22% to 78% height, full width): calm and dark, low detail, slightly blurred: the dim far end of the room. It will be covered.
+- Left and right edges (outer 12% each side, full height): tall bookshelves with old spell books, scrolls, potion bottles glowing softly, a star chart on parchment (no writing), a crystal on a stand.
+- Bottom 22%: dark wooden floor with a faint golden star mosaic and the backs of two carved high-backed wooden chairs in the far left and far right corners.
+
+Strict rules: no text, no letters, no numbers, no runes, no logos anywhere. No people, no animals, no penguins, no characters. No table in the middle, no playing cards. Full bleed painting edge to edge, no border, no frame.

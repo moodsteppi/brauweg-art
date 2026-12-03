@@ -1,0 +1,9 @@
+Generate ONE image, square 1024x1024, and save it. Use the attached image only as a STYLE reference (painterly, rich mobile-game illustration).
+
+Show exactly four separate objects for a German Skat club card table, arranged in a 2x2 grid, each object centered in its own quadrant with lots of empty space around it, nothing touching or overlapping, seen from above at a steep 3/4 angle (as if looking down at a table):
+1. top-left: a small paper score pad with blank ruled lines and a yellow wooden pencil lying across it. The lines are empty, absolutely no writing, no numbers, no letters.
+2. top-right: a white porcelain coffee cup with a thin gold rim on a matching saucer, filled with dark coffee.
+3. bottom-left: a small glass ashtray-free bowl with salted pretzel sticks (Salzstangen).
+4. bottom-right: a polished brass table lamp base is NOT wanted; instead: a small green felt-covered wooden card box with a brass clasp, closed.
+Background: perfectly flat solid magenta #FF00FF everywhere around the objects, no texture, no shading, no cast shadows on the background.
+Strict rules: no text, no letters, no numbers, no logos, no people, no animals.
