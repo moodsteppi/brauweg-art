@@ -1,0 +1,12 @@
+Generate one image (use your image generation tool) and save it as a PNG, portrait 2:3.
+
+Image 1 is the travel map of a cute mini-golf game (painted soft 3D cartoon style, top-down-ish view on a turquoise sea): three course islands connected by a dotted golden path and little wooden bridges.
+
+Redraw this map in exactly the same style, now with FIVE course islands along one winding dotted golden path from the bottom to the top (the islands must be a bit smaller so all five fit with sea around each, none touching the image border):
+1. bottom center: the castle island (stone tower with red roof, round green with flag) - like in image 1
+2. lower left: the pirate island (shipwreck, palm, treasure chest, green with flag) - like in image 1
+3. middle right: the ice island (igloo, ice arch, snowy pine, ice lane with flag) - like in image 1
+4. upper left: NEW floating cloud island hovering above the sea: grassy island with a small wooden windmill and a mini-golf green with flag, fluffy white clouds under it, a thin shadow on the water below
+5. top right: NEW volcano island: dark basalt columns, a small cute smoking volcano with orange glow, lava rivulets, a mini-golf green with flag
+
+The dotted path and small wooden bridges connect 1 -> 2 -> 3 -> 4 -> 5. Keep the sea, sparkles, small rocks, seagulls and a few clouds at the corners like in image 1. No text, no labels, no frame.

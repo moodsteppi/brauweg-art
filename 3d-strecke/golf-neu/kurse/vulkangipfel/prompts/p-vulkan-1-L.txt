@@ -1,0 +1,9 @@
+Generate one image (use your image generation tool) and save it as a PNG, landscape 3:2.
+
+Image 1 is a background panorama strip of a cute mini-golf game (painted soft 3D cartoon style). Paint a NEW panorama background in the same style and the same layout:
+
+Theme "Vulkangipfel" (volcano peak): dusk, sky deep purple at the top fading to glowing orange-pink near the horizon, a few warm clouds. At the horizon distant purple mountains and two or three cute smoking volcano cones with soft orange glow. In the middle ground a calm glowing orange lava lake with dark basalt column islands, small stone arches and a few glowing lanterns on a basalt jetty. Friendly and cozy, not scary.
+
+Layout (important): the horizon line runs perfectly horizontal at exactly half of the image height. Sky above. The very bottom 15% of the image is a continuous foreground row of dark basalt rocks with small green ferns and tiny glowing embers across the whole width. Put the biggest islands / landmarks in the left half.
+
+No text, no frame, no people, no characters, no golf course in the foreground.

@@ -1,0 +1,7 @@
+Generate one image (use your image generation tool) and save it as a PNG, landscape 3:2.
+
+Image 1 is the LEFT part of a wide background panorama of a cute mini-golf game (painted soft 3D cartoon style). Paint the part that continues it to the RIGHT: the left edge of your image must continue the right edge of image 1 seamlessly — same horizon height (exactly half of the image height), same sky colors and gradient, same lighting, same foreground row at the bottom 15%, same scale.
+
+Theme "Wolkeninseln" (cloud islands): bright sunny day high above the sky. Sky light blue at the top fading to warm pale gold near the horizon with a few fluffy clouds. At the horizon an endless soft white sea of clouds. On the cloud sea: several floating grassy islands of different sizes with rocky undersides, small wooden windmills, blossoming pink trees, little waterfalls pouring off the island edges into the clouds, narrow rope bridges between some islands, a few small hot air balloons far away.
+
+Show new, different landmarks than in image 1 (do not repeat the same islands or buildings). No text, no frame, no people, no characters, no golf course in the foreground.

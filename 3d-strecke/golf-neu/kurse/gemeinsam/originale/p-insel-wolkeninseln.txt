@@ -1,0 +1,9 @@
+Generate one image (use your image generation tool) and save it as a PNG, landscape 3:2.
+
+Image 1 and image 2 are lobby backdrops of a cute mini-golf game (painted soft 3D cartoon style): a floating island seen from the front, a big EMPTY flat green lawn in the front middle where the players stand, decorations only along the back edge, sky all around.
+
+Draw a NEW backdrop in exactly the same style, same camera, same size and shape of the island, same big empty green lawn in the front middle, same composition:
+
+Theme "Wolkeninseln" (cloud islands): bright daytime sky, light blue with soft pink-gold morning light, lots of fluffy white clouds below and around. The island edge is grassy with soft rounded gray rocks; under the island a rocky underside wrapped in fluffy clouds. Along the back edge: a small wooden windmill, a blossoming tree, a little mini-golf lane with a red flag, a narrow wooden plank bridge leading to a second tiny floating island in the background, a few smaller floating islands far away in the sky.
+
+Keep the front lawn completely empty: no characters, no objects, no text.

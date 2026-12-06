@@ -1,0 +1,9 @@
+Generate one image (use your image generation tool) and save it as a PNG, landscape 3:2.
+
+Image 1 and image 2 are lobby backdrops of a cute mini-golf game (painted soft 3D cartoon style): a floating island seen from the front, a big EMPTY flat green lawn in the front middle where the players stand, decorations only along the back edge, sky all around.
+
+Draw a NEW backdrop in exactly the same style, same camera, same size and shape of the island, same big empty green lawn in the front middle, same composition:
+
+Theme "Vulkangipfel" (volcano peak): dusky orange-purple evening sky with warm glow. The lawn is a dark green golf turf. The island rim is made of dark hexagonal basalt columns with thin glowing orange cracks; glowing lava drips from the underside. Along the back edge: a cute smoking volcano cone with a soft orange glow, tall basalt columns, a little mini-golf lane with a red flag, a small stone arch, a couple of glowing lanterns. Friendly and cozy, not scary.
+
+Keep the front lawn completely empty: no characters, no objects, no text.

@@ -1,0 +1,10 @@
+Generate one image (use your image generation tool) and save it as a PNG, square 1:1.
+
+Image 1 and image 2 are ground textures of a cute mini-golf game (painted soft cartoon style, seen straight from above, even flat lighting). Paint a NEW texture in the same painted style:
+
+A wall of light gray rounded natural stones fitted together, with thin moss in the joints, soft warm light, painted cartoon stones (seen straight from the front).
+
+Requirements:
+- Seamless tileable texture: the left edge must continue into the right edge and the top edge into the bottom edge without any visible seam.
+- Seen straight from above, even soft lighting, no strong shadows, no vignette, no perspective, no horizon.
+- Evenly distributed detail, no single large eye-catching feature, no objects, no text, no frame.

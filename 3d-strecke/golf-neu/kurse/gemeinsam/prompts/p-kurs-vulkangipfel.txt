@@ -1,0 +1,9 @@
+Generate one image (use your image generation tool) and save it as a PNG.
+
+Image 1 and image 2 are course icons of a cute mini-golf game (painted soft 3D cartoon style, warm lighting, chunky shapes). Draw a NEW icon in exactly the same style, same framing, same size of the island in the frame, same camera angle:
+
+Course "Vulkangipfel" (volcano peak): a small island of dark hexagonal basalt columns with a mini-golf green (dark stone rim, hole with red flag, yellow golf ball), a small cute smoking volcano cone behind it with a soft orange glow, glowing orange lava around the bottom of the island instead of water, a few glowing cracks. Friendly and cute, not scary.
+
+Requirements:
+- Square image, the island centered with some space around it.
+- Plain flat uniform light gray background (#EBEBEB) everywhere around the island, no sky, no scenery, no shadow on the background, no text, no frame.

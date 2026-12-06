@@ -1,0 +1,9 @@
+Generate one image (use your image generation tool) and save it as a PNG.
+
+Image 1 and image 2 are course icons of a cute mini-golf game (painted soft 3D cartoon style, warm lighting, chunky shapes). Draw a NEW icon in exactly the same style, same framing, same size of the island in the frame, same camera angle:
+
+Course "Wolkeninseln" (cloud islands): a small floating grassy sky island with a mini-golf green (wooden rim, hole with red flag, yellow golf ball), a tiny wooden windmill, a narrow plank bridge leading off to a second tiny floating island, fluffy white clouds wrapped around the bottom of the island instead of water, rocky underside visible below the clouds.
+
+Requirements:
+- Square image, the island centered with some space around it.
+- Plain flat uniform light gray background (#EBEBEB) everywhere around the island, no sky, no scenery, no shadow on the background, no text, no frame.
