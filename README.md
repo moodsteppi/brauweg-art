@@ -36,6 +36,7 @@ Blattwechsel gezogen hätte.
 | `szenerien/` | Tischszenerien in voller Auflösung (1024 × 1536) |
 | `wappen/` | Clanwappen (512 × 512, mit Alpha) |
 | `zauberwald/` | Das Zauberer-Blatt |
+| `kisten/` | Kisten-Rework: Tageskiste, Teile, Joker, Boost-Karten, Emotes, Regal-Bühne (codex, mit Alpha; siehe `kisten/LIESMICH.txt`) |
 | `ablauf-entwuerfe/` | Entwürfe zum Rundenabschluss |
 | `_blattbau/` | Werkstattordner der Kartenerzeugung |
 | Einzeldateien | App-Symbol, Biome des Trophäenpfads, Hintergründe |
