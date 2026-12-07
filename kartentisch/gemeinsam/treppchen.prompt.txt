@@ -1,0 +1,10 @@
+Generate ONE image, landscape 1536x1024, and save it. Use the attached image only as a STYLE reference (painterly, warm, rich mobile-game illustration, polished wood and brass, soft glow).
+
+Motif: a winners' podium for a cozy tavern card game, seen straight from the front at eye level (no top-down view), centered, filling about 85% of the image width:
+- three wooden podium blocks side by side, touching: the middle block is the tallest, the left block medium height, the right block the lowest (classic 2-1-3 podium).
+- made of polished dark oak planks with brass corner fittings and brass rivets.
+- on the front of the middle block a round GOLD medallion, on the left block a round SILVER medallion, on the right block a round BRONZE medallion. The medallions are plain shiny discs with a simple laurel ring, absolutely NO numbers and NO letters.
+- the top surface of each block is flat and visible only as a thin edge (eye-level view), so small figures can stand on it.
+- a soft warm shadow directly under the podium.
+Background: perfectly flat solid magenta #FF00FF everywhere around the podium, no texture, no gradient, no floor, no shadows on the background except directly under the podium.
+Strict rules: no text, no numbers, no letters, no characters, no people, no penguins, no trophies on top.

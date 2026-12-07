@@ -1,0 +1,8 @@
+Generate ONE image, square 1024x1024, and save it. Use the attached image only as a STYLE reference for the painting style and materials.
+
+Motif: a perfectly top-down (orthographic, straight from above, no perspective) view of the RIM of a rectangular card table with rounded corners, in a wizard's observatory. Only the rim is painted.
+- The rim is a continuous rounded-rectangle frame of uniform thickness, about 8% of the image width, made of polished dark ebony wood with a deep violet sheen, with ONE thin continuous silver inlay line running along the middle of the rim all the way around, and small silver crescent-moon caps on the four corners. NO other ornaments: the four straight sides must be completely uniform along their whole length, perfectly straight and identical in thickness, the wood grain runs along each side.
+- The outer edge of the rim touches the image border with only a 3% margin on all four sides. The corner radius is about 10% of the image width.
+- INSIDE the rim: perfectly flat solid magenta #FF00FF, no texture, no shading, no shadow.
+- OUTSIDE the rim (the thin margin): perfectly flat solid magenta #FF00FF.
+Strict rules: no text, no runes, no cards, no objects on the table, no felt, no perspective, no drop shadow onto the magenta.
