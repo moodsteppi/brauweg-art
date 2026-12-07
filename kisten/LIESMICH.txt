@@ -1,0 +1,25 @@
+Kisten-Rework: Bilder zur Bestellung docs/ASSETS-KISTEN.md (gemalt mit codex am 07.12.2026)
+
+Robins Entscheidung: Die vier Kistenarten Holz, Silber, Gold und Diamant werden NICHT neu gemalt.
+Dafür nimmst du die vorhandenen Truhen (public/hub/truhe-*.webp, public/truhe/*-offen.webp und
+die 3D-Clips landen/warten/auf). Neu ist nur die Tageskiste. Den Zustand "schliesst auf" gibt es
+nicht als Bild, das Leuchten am Schloss machst du im Code.
+
+Drin sind 25 Bilder, alle PNG, Rohgröße:
+- kiste-tag, kiste-tag-offen (1254 x 1254). Unterkante deckungsgleich ausgerichtet.
+- kistenplatz-leer
+- teil-selten, teil-episch, teil-legendaer, teil-emote
+- joker-selten, joker-episch, joker-legendaer
+- boost-xp, boost-muenzen, boost-manufaktur-schub, boost-manufaktur-ertrag,
+  boost-siedler-eile, boost-startschild, boost-zweites-leben (1024 x 1536, Alpha außerhalb der Karte)
+- buehne-regal, buehne-regal-weihnacht (1024 x 1536, deckend). Die oberen 1110 px sind
+  pixelgenau die heutige Bühne, die Naht ist weich übergeblendet. Darunter liegen Dielenboden
+  und Regalbrett mit Pik-Konsolen. Auf dem Brett ist nichts, dort kommen die Kisten hin.
+- emote-jubel, emote-staunen, emote-cool (episch, Goldrahmen),
+  emote-krone, emote-feuer (legendär, Lila-Gold-Rahmen)
+- kiste-strahlen (Kann, die Mitte ist leer)
+
+Geprüft: Bis auf die Bühnen sind alle vier Ecken Alpha 0, es gibt kein Schachbrett und keinen Text.
+Nicht geprüft habe ich, wie sie in der App aussehen: Lesbarkeit bei 24 bzw. 46 px und ob die
+Kisten auf dem Brett stehen. Das siehst du im Browser mit deinem Entwurf.
+Ins Archiv brauweg-art (Ordner kisten/) sind sie noch nicht gegangen.

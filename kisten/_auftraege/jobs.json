@@ -1,0 +1,179 @@
+[
+ {
+  "name": "kiste-tag",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-holz.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male eine geschlossene Schatzkiste für ein Handyspiel. Tageskiste: grünes Holz mit Goldkanten, eine rote Schleife über dem Deckel, an der ein kleines Pergament mit rotem Siegel hängt (ohne Schrift). Sie soll „Belohnung für heute“ sagen. Gleiche Grundform, Blickwinkel, Licht und Größe im Bild wie die Vorlage-Holztruhe. Schloss zu, kein Inhalt sichtbar. Die Kiste füllt etwa 70 % der Bildbreite, mittig, unten 8 % Luft. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "kiste-tag-offen",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-holz.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male dieselbe Kiste wie beschrieben, aber geöffnet. Tageskiste: grünes Holz mit Goldkanten, eine rote Schleife über dem Deckel, an der ein kleines Pergament mit rotem Siegel hängt (ohne Schrift). Sie soll „Belohnung für heute“ sagen. Gleiche Grundform, Blickwinkel, Licht und Größe im Bild wie die Vorlage-Holztruhe. Derselbe Blickwinkel, der Korpus an exakt derselben Stelle, der Deckel nach hinten offen, die Kiste innen LEER, ein warmer goldener Lichtschein steigt aus dem Inneren. Die Kiste füllt etwa 70 % der Bildbreite, mittig, unten 8 % Luft. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "kistenplatz-leer",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-holz.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male eine leere, flache Mulde in einem Holzregal, von vorn leicht oben gesehen: dunkler Holzrahmen mit Messingecken, innen dunkler Filzboden. Darin ein gestrichelter, nur angedeuteter Umriss einer Kiste, wie eingeritzt. Sie steht an der Stelle einer Kiste und darf nicht größer wirken als die Vorlage-Truhe (etwa 70 % der Bildbreite). Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "teil-selten",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male einen Stoff-Flicken in der Form ein Puzzleteil mit einer Nase oben und rechts und einer Einbuchtung links und unten, Farbe Blau, schlicht, ohne Verzierung, mit sichtbarer Ziernaht am Rand. Er steht für „ein Stück von einem Skin“. Mittig, etwa 75 % der Fläche, von vorn, leicht plastisch. Muss auch bei 24 Pixeln noch klar erkennbar sein. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "teil-episch",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male einen Stoff-Flicken in der Form ein Puzzleteil mit einer Nase oben und rechts und einer Einbuchtung links und unten, Farbe Lila, mit goldener Ziernaht und einem kleinen aufgestickten Stern, mit sichtbarer Ziernaht am Rand. Er steht für „ein Stück von einem Skin“. Mittig, etwa 75 % der Fläche, von vorn, leicht plastisch. Muss auch bei 24 Pixeln noch klar erkennbar sein. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "teil-legendaer",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male einen Stoff-Flicken in der Form ein Puzzleteil mit einer Nase oben und rechts und einer Einbuchtung links und unten, Farbe Gold-Orange, mit goldener Ziernaht, drei aufgestickten Sternen und leichtem Glitzern am Rand, mit sichtbarer Ziernaht am Rand. Er steht für „ein Stück von einem Skin“. Mittig, etwa 75 % der Fläche, von vorn, leicht plastisch. Muss auch bei 24 Pixeln noch klar erkennbar sein. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "joker-selten",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male dasselbe Puzzleteil (ein Puzzleteil mit einer Nase oben und rechts und einer Einbuchtung links und unten), aber aus glänzendem Metall in Blau-Silber statt Stoff, mit einem Regenbogen-Schimmer an den Kanten und einem eingeprägten Stern in der Mitte. Es soll wie die wertvollere Version eines Stoff-Puzzleteils wirken. Kein Buchstabe J. Mittig, etwa 75 % der Fläche. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "joker-episch",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male dasselbe Puzzleteil (ein Puzzleteil mit einer Nase oben und rechts und einer Einbuchtung links und unten), aber aus glänzendem Metall in Lila-Metall statt Stoff, mit einem Regenbogen-Schimmer an den Kanten und einem eingeprägten Stern in der Mitte. Es soll wie die wertvollere Version eines Stoff-Puzzleteils wirken. Kein Buchstabe J. Mittig, etwa 75 % der Fläche. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "joker-legendaer",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male dasselbe Puzzleteil (ein Puzzleteil mit einer Nase oben und rechts und einer Einbuchtung links und unten), aber aus glänzendem Metall in Gold statt Stoff, mit einem Regenbogen-Schimmer an den Kanten und einem eingeprägten Stern in der Mitte. Es soll wie die wertvollere Version eines Stoff-Puzzleteils wirken. Kein Buchstabe J. Mittig, etwa 75 % der Fläche. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "teil-emote",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/emote-prusten.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male einen runden Stoff-Flicken in Puzzle-Form (rund mit einer Nase oben und rechts), Farbe Türkis, mit Ziernaht am Rand und einem aufgestickten, lachenden Pinguingesicht in der Mitte (Pinguin wie in der Vorlage, aber gestickt). Mittig, etwa 75 % der Fläche. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "boost-xp",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: Hochformat 1024 x 1536. Male eine Spielkarte im Hochformat 2:3 für ein Handyspiel. Kartenrahmen: dunkles Nachtblau, schmaler goldener Rand, abgerundete Ecken, oben eine leere goldene Zierleiste (OHNE Schrift, dort setzt die App den Namen). Mittig ein großes Symbol, darunter etwa 25 % der Kartenhöhe ruhig und leer (dort steht später Text). Die Karte füllt das Bild bis auf einen schmalen transparenten Rand. Außerhalb der Karte transparenter Hintergrund (Alphakanal), kein Schachbrettmuster. Keine Zahlen, kein „x2“, keine Buchstaben. Symbol: ein grün leuchtender Stern mit zwei Pfeilen nach oben. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "boost-muenzen",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: Hochformat 1024 x 1536. Male eine Spielkarte im Hochformat 2:3 für ein Handyspiel. Kartenrahmen: dunkles Nachtblau, schmaler goldener Rand, abgerundete Ecken, oben eine leere goldene Zierleiste (OHNE Schrift, dort setzt die App den Namen). Mittig ein großes Symbol, darunter etwa 25 % der Kartenhöhe ruhig und leer (dort steht später Text). Die Karte füllt das Bild bis auf einen schmalen transparenten Rand. Außerhalb der Karte transparenter Hintergrund (Alphakanal), kein Schachbrettmuster. Keine Zahlen, kein „x2“, keine Buchstaben. Symbol: zwei übereinanderliegende Goldmünzen, eine mit Pik-Prägung, ohne Zahlwert. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "boost-manufaktur-schub",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: Hochformat 1024 x 1536. Male eine Spielkarte im Hochformat 2:3 für ein Handyspiel. Kartenrahmen: dunkles Nachtblau, schmaler goldener Rand, abgerundete Ecken, oben eine leere goldene Zierleiste (OHNE Schrift, dort setzt die App den Namen). Mittig ein großes Symbol, darunter etwa 25 % der Kartenhöhe ruhig und leer (dort steht später Text). Die Karte füllt das Bild bis auf einen schmalen transparenten Rand. Außerhalb der Karte transparenter Hintergrund (Alphakanal), kein Schachbrettmuster. Keine Zahlen, kein „x2“, keine Buchstaben. Symbol: ein Zahnrad mit einem gelben Blitz davor. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "boost-manufaktur-ertrag",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: Hochformat 1024 x 1536. Male eine Spielkarte im Hochformat 2:3 für ein Handyspiel. Kartenrahmen: dunkles Nachtblau, schmaler goldener Rand, abgerundete Ecken, oben eine leere goldene Zierleiste (OHNE Schrift, dort setzt die App den Namen). Mittig ein großes Symbol, darunter etwa 25 % der Kartenhöhe ruhig und leer (dort steht später Text). Die Karte füllt das Bild bis auf einen schmalen transparenten Rand. Außerhalb der Karte transparenter Hintergrund (Alphakanal), kein Schachbrettmuster. Keine Zahlen, kein „x2“, keine Buchstaben. Symbol: eine Sanduhr, aus der kleine Spielkarten statt Sand fallen. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "boost-siedler-eile",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: Hochformat 1024 x 1536. Male eine Spielkarte im Hochformat 2:3 für ein Handyspiel. Kartenrahmen: dunkles Nachtblau, schmaler goldener Rand, abgerundete Ecken, oben eine leere goldene Zierleiste (OHNE Schrift, dort setzt die App den Namen). Mittig ein großes Symbol, darunter etwa 25 % der Kartenhöhe ruhig und leer (dort steht später Text). Die Karte füllt das Bild bis auf einen schmalen transparenten Rand. Außerhalb der Karte transparenter Hintergrund (Alphakanal), kein Schachbrettmuster. Keine Zahlen, kein „x2“, keine Buchstaben. Symbol: ein Holzhammer mit Bewegungslinien vor einem kleinen Fachwerkhaus. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "boost-startschild",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: Hochformat 1024 x 1536. Male eine Spielkarte im Hochformat 2:3 für ein Handyspiel. Kartenrahmen: dunkles Nachtblau, schmaler goldener Rand, abgerundete Ecken, oben eine leere goldene Zierleiste (OHNE Schrift, dort setzt die App den Namen). Mittig ein großes Symbol, darunter etwa 25 % der Kartenhöhe ruhig und leer (dort steht später Text). Die Karte füllt das Bild bis auf einen schmalen transparenten Rand. Außerhalb der Karte transparenter Hintergrund (Alphakanal), kein Schachbrettmuster. Keine Zahlen, kein „x2“, keine Buchstaben. Symbol: ein runder Ritterschild mit blauem Schimmer. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "boost-zweites-leben",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: Hochformat 1024 x 1536. Male eine Spielkarte im Hochformat 2:3 für ein Handyspiel. Kartenrahmen: dunkles Nachtblau, schmaler goldener Rand, abgerundete Ecken, oben eine leere goldene Zierleiste (OHNE Schrift, dort setzt die App den Namen). Mittig ein großes Symbol, darunter etwa 25 % der Kartenhöhe ruhig und leer (dort steht später Text). Die Karte füllt das Bild bis auf einen schmalen transparenten Rand. Außerhalb der Karte transparenter Hintergrund (Alphakanal), kein Schachbrettmuster. Keine Zahlen, kein „x2“, keine Buchstaben. Symbol: eine weiße Feder mit einem kleinen roten Herz. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "buehne-regal",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/buehne.png",
+   "D:/Claude/entwuerfe/kisten/vorlagen/regal-brett.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: Hochformat 1024 x 1536. Verlängere dieses Bild nach unten auf das Hochformat 1024 x 1536. Der obere Teil bleibt exakt wie die Vorlage (gleicher Raum, gleiches Licht, gleiche runde Bühne an derselben Stelle und in derselben Größe). Unten geht die Vorderkante der runden Holzbühne in einen ruhigen, warmen Holzdielenboden über. Darauf steht über die ganze Breite ein langes, schlichtes Holzregalbrett mit geschnitzten Pik-Konsolen wie in der zweiten Vorlage. Auf dem Brett und 200 Pixel darüber bleibt alles leer: keine Gegenstände, keine Deko, keine Geschenke. Der Boden läuft am unteren Rand weich ins Dunkle aus. Gleicher Malstil, deckend (kein transparenter Hintergrund), kein Text. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "buehne-regal-weihnacht",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/buehne-weihnacht.png",
+   "D:/Claude/entwuerfe/kisten/vorlagen/regal-brett.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: Hochformat 1024 x 1536. Verlängere dieses Bild nach unten auf das Hochformat 1024 x 1536. Der obere Teil bleibt exakt wie die Vorlage (gleicher Raum, gleiches Licht, gleiche runde Bühne an derselben Stelle und in derselben Größe). Unten geht die Vorderkante der runden Holzbühne in einen ruhigen, warmen Holzdielenboden über. Darauf steht über die ganze Breite ein langes, schlichtes Holzregalbrett mit geschnitzten Pik-Konsolen wie in der zweiten Vorlage. Auf dem Brett und 200 Pixel darüber bleibt alles leer: keine Gegenstände, keine Deko, keine Geschenke. Der Boden läuft am unteren Rand weich ins Dunkle aus. Gleicher Malstil, deckend (kein transparenter Hintergrund), kein Text. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "emote-jubel",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/emote-prusten.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male ein Emote-Medaillon exakt im Format der Vorlage: runder Gold-Rahmen, darin der Ritter-Pinguin aus der Vorlage als Brustbild. Ausdruck: reißt beide Flügel hoch, Konfetti um den Kopf. Gleiche Größe und Lage des Rahmens wie in der Vorlage, gleicher Pinguin. Keine Sprechblase. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "emote-staunen",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/emote-prusten.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male ein Emote-Medaillon exakt im Format der Vorlage: runder Gold-Rahmen, darin der Ritter-Pinguin aus der Vorlage als Brustbild. Ausdruck: große Augen, Schnabel offen, kleine Sterne um den Kopf. Gleiche Größe und Lage des Rahmens wie in der Vorlage, gleicher Pinguin. Keine Sprechblase. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "emote-cool",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/emote-prusten.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male ein Emote-Medaillon exakt im Format der Vorlage: runder Gold-Rahmen, darin der Ritter-Pinguin aus der Vorlage als Brustbild. Ausdruck: trägt eine Sonnenbrille, grinst lässig, Flügel als Daumen hoch. Gleiche Größe und Lage des Rahmens wie in der Vorlage, gleicher Pinguin. Keine Sprechblase. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "emote-krone",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/emote-prusten.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male ein Emote-Medaillon exakt im Format der Vorlage: runder Lila-Gold-Rahmen, darin der Ritter-Pinguin aus der Vorlage als Brustbild. Ausdruck: trägt eine Krone statt des Helms, majestätischer Blick. Gleiche Größe und Lage des Rahmens wie in der Vorlage, gleicher Pinguin. Keine Sprechblase. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "emote-feuer",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/emote-prusten.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male ein Emote-Medaillon exakt im Format der Vorlage: runder Lila-Gold-Rahmen, darin der Ritter-Pinguin aus der Vorlage als Brustbild. Ausdruck: Augen glühen, um den Kopf züngeln stilisierte Flammen. Gleiche Größe und Lage des Rahmens wie in der Vorlage, gleicher Pinguin. Keine Sprechblase. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ },
+ {
+  "name": "kiste-strahlen",
+  "vorlagen": [
+   "D:/Claude/entwuerfe/kisten/vorlagen/truhe-gold.png"
+  ],
+  "prompt": "Erzeuge mit deinem Bildwerkzeug genau EIN Bild. Antworte danach nur mit \"fertig\". Format: quadratisch 1024 x 1024. Male einen goldenen Strahlenkranz mit weichem Leuchten, der später hinter einer aufgehenden Kiste steht. Die inneren 40 % des Bildes bleiben leer und transparent. Strahlen gleichmäßig rundherum. Freigestellt mit echtem transparentem Hintergrund (Alphakanal): kein Schachbrettmuster, kein Boden, kein Schatten nach außen, kein Rahmen um das Bild. Kein Text, keine Buchstaben, keine Zahlen. Quadratisch. Stil exakt wie die Vorlage: polierter, stilisierter 3D-Look mit warmem, gemaltem Anstrich, kräftige, leicht runde Formen, satte Farben, Licht von oben links, weiche Schatten im Objekt. Handyspiel, kein Fotorealismus."
+ }
+]
