@@ -386,7 +386,10 @@ function flug(m, t) {
 }
 
 // ---------- Posen ----------
-export const DAUER = { landen: 1.3, warten: 2.0, auf: 2.6 };
+// „leer" ist „auf" ohne Münzregen: In der neuen Kistenöffnung springen die
+// Funde einzeln aus der Truhe (Karten), und Münzen passten nicht zu jedem
+// Inhalt (Robin, 07.12.2026).
+export const DAUER = { landen: 1.3, warten: 2.0, auf: 2.6, leer: 2.6 };
 const BASIS_Y = -0.24;
 
 function setze(seg, t) {
@@ -402,7 +405,7 @@ function setze(seg, t) {
     const w = 0.5 - 0.5 * Math.cos(Math.PI * 2 * t / DAUER.warten);
     sy = 1 + 0.018 * Math.sin(Math.PI * 2 * t / DAUER.warten); sx = 1 - 0.01 * Math.sin(Math.PI * 2 * t / DAUER.warten);
     deckel = -0.035 * w * (0.6 + 0.4 * Math.sin(Math.PI * 2 * t * 3 / DAUER.warten) ** 2); fuge = 1.2 * w; lochGlut = w;
-  } else if (seg === 'auf') {
+  } else if (seg === 'auf' || seg === 'leer') {
     const ta = 0.6;
     if (t < ta) { const k = t / ta; sy = 1 - 0.1 * k * k; sx = 1 + 0.05 * k; rz = Math.sin(t * 58) * 0.055 * k; px = Math.sin(t * 71) * 0.025 * k; deckel = -0.07 * k * (0.5 + 0.5 * Math.sin(t * 47)); fuge = 0.6 + 2.2 * k * k; lochGlut = 1 + k; bloomS = 0.28 + 0.25 * k; }
     else {
@@ -411,7 +414,7 @@ function setze(seg, t) {
       deckel = -1.85 * (1 - Math.exp(-b * 9) * Math.cos(b * 14));
       glut = 0.85 + 1.6 * Math.exp(-b * 3); fuge = 0; saeule = sanft(b / 0.12) * (0.55 + 0.45 * Math.exp(-b * 2.2)); strahlen = sanft(b / 0.25) * (0.13 + 0.25 * Math.exp(-b * 2.5));
       schein = 1.1 * Math.exp(-b * 9) + 0.25; bloomS = 0.3 + 0.6 * Math.exp(-b * 6); wackel = 0.08 * Math.exp(-b * 9); nah = sanft((b - 0.35) / 1.1); lochGlut = 2;
-      funkT = b; muenzT = b;
+      funkT = b; muenzT = seg === 'auf' ? b : -1;
     }
   }
   const T = W.truhe; T.position.set(px, y, 0); T.scale.set(sx, sy, sx); T.rotation.set(0, ry, rz);
@@ -421,7 +424,7 @@ function setze(seg, t) {
   W.lochMat.emissive.set(s.licht); W.lochMat.emissiveIntensity = lochGlut * 0.9;
   W.innenLicht.intensity = glut * 4.5 + fuge * 1.2;
   W.saeule.material.opacity = saeule * 0.42; W.saeule.scale.set(1, 0.6 + 0.4 * sanft(saeule * 2), 1);
-  W.strahlen.material.opacity = strahlen; W.strahlen.rotation.z = (seg === 'auf' ? t : 0) * 0.35;
+  W.strahlen.material.opacity = strahlen; W.strahlen.rotation.z = (seg === 'auf' || seg === 'leer' ? t : 0) * 0.35;
   W.schein.material.opacity = schein * 0.32; W.schein.scale.setScalar(3 + schein * 2.5);
   bloom.strength = bloomS;
   const hoch = y; W.klecks.scale.setScalar(1 / (1 + hoch * 0.35)); W.klecks.material.opacity = 1 / (1 + hoch * 0.8);
@@ -435,8 +438,8 @@ function setze(seg, t) {
   // Glitzern (warten + nach dem Öffnen)
   for (const p of W.glitzer) { const d = p.userData; let a = 0;
     if (seg === 'warten') { const ph = (t / DAUER.warten + d.phase) % 1; a = Math.max(0, Math.sin(ph * Math.PI * 2)) ** 6; }
-    if (seg === 'auf' && funkT > 0.5) { const ph = ((funkT - 0.5) / 1.1 + d.phase) % 1; a = Math.max(0, Math.sin(ph * Math.PI * 2)) ** 6 * sanft((2.6 - 0.6 - funkT) / 0.3 + 1); }
-    p.position.set(d.x, d.y + (seg === 'auf' ? 0.4 : 0), d.z); p.scale.setScalar(d.gross * (0.3 + a)); p.material.opacity = a; }
+    if ((seg === 'auf' || seg === 'leer') && funkT > 0.5) { const ph = ((funkT - 0.5) / 1.1 + d.phase) % 1; a = Math.max(0, Math.sin(ph * Math.PI * 2)) ** 6 * sanft((2.6 - 0.6 - funkT) / 0.3 + 1); }
+    p.position.set(d.x, d.y + (seg === 'auf' || seg === 'leer' ? 0.4 : 0), d.z); p.scale.setScalar(d.gross * (0.3 + a)); p.material.opacity = a; }
   // Münzen
   for (const m of W.muenzen) { const tt = muenzT - m.userData.start; if (muenzT < 0 || tt < 0) { m.visible = false; continue; }
     m.visible = true; const { p, rot } = flug(m, tt); m.position.copy(p); m.rotation.set(rot.x, rot.y, rot.z); }

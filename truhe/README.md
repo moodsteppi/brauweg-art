@@ -16,6 +16,7 @@ damit Icon und Öffnung dieselbe Truhe zeigen.
 | `truhe-<g>-landen.mp4` | 1,3 s: fällt herein, staucht beim Aufprall, Staubring, Deckel klappert |
 | `truhe-<g>-warten.mp4` | 2,0 s Schleife: atmet, Licht aus der Fuge und dem Schlüsselloch, Glitzern |
 | `truhe-<g>-auf.mp4` | 2,6 s: spannen und zittern, aufplatzen, Lichtsäule, Strahlen, Münzregen, Kamera schwenkt hoch |
+| `truhe-<g>-leer.mp4` | 2,6 s: wie „auf", aber ohne Münzregen — für die Kistenöffnung mit Zufallsinhalt, danach springen die Funde einzeln aus der Kiste (Robin, 07.12.2026) |
 | `truhe-<g>-offen.webp` | letztes Bild von „auf" (für weniger Bewegung) |
 | `muenzen-<g>.webp` | freigestellter Münzhaufen für die Belohnungskarte (Original: `haufen/<g>.png`) |
 
@@ -29,7 +30,7 @@ und `three` aus `brauweg/node_modules`.
 
 ```bash
 node render.mjs probe gold                 # Probebilder nach aus/probe
-node render.mjs film gold [landen|warten|auf]
+node render.mjs film gold [landen|warten|auf|leer]
 node render.mjs haufen gold
 node ausliefern.mjs                        # kopiert/wandelt nach public/truhe
 ```
