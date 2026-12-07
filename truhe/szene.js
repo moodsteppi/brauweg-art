@@ -13,7 +13,23 @@ const STIL = {
   silber:  { panel: 'lack', brett: '#2d6fe0', fuge: '#0d2a66', band: { art: 'metall', farbe: '#c7d2e0', rau: 0.3 }, zier: '#f2bf48', edel: '#35b6ff', muenzen: 28, licht: '#cfeaff', emblem: 'stein', name: 'Silbertruhe' },
   gold:    { panel: 'metall', brett: '#ffd65a', fuge: '#8a5200', band: { art: 'lack', farbe: '#1c46b6', rau: 0.3 }, zier: '#ffc63e', edel: null, rauten: true, muenzen: 36, licht: '#ffd56e', emblem: 'raute', name: 'Goldtruhe' },
   diamant: { panel: 'lack', brett: '#1a4cc8', fuge: '#061a52', band: { art: 'metall', farbe: '#ffc540', rau: 0.22 }, zier: '#ffc540', edel: '#5cdcff', muenzen: 46, licht: '#9ff0ff', emblem: 'grossstein', name: 'Diamanttruhe' },
+  // Tageskiste wie das Hub-Bild kiste-tag.webp: grüne Bretter, Goldbeschlag, rote Schleife mit Anhänger.
+  tag:     { panel: 'holz', brett: '#2c7a2a', fuge: '#0c300e', band: { art: 'metall', farbe: '#f3b83c', rau: 0.28 }, zier: '#ffcf4a', edel: null, muenzen: 24, licht: '#ffe08a', emblem: null, schleife: true, name: 'Tageskiste' },
 };
+
+/** Farben der Seltenheiten wie die Joker-/Teil-Bilder in public/kisten. */
+const STUFE = { selten: '#3b8cff', episch: '#a24dff', legendaer: '#ffc233' };
+/** Wo die Funde schweben: Bildmitte über der offenen Truhe (Kamera nach dem Schwenk). */
+const SCHWEBE = new THREE.Vector3(0, 3.62, 1.5);
+/**
+ * Raus-Filme: erst springt der Fund heraus (bis SCHLEIFE[art]), danach eine
+ * nahtlose Schleife von SCHLEIFE_L Sekunden — die App springt am Ende auf
+ * SCHLEIFE[art] zurück (Schlüsselbild genau dort, siehe render.mjs).
+ */
+export const SCHLEIFE_L = 2.0;
+export const SCHLEIFE = { muenzen: 2.1, edelsteine: 0.9, joker: 0.9, teil: 0.9, bild: 1.3 };
+/** Strahlen: 18 Zacken, je Schleife genau zwei Zacken weiter, damit die Naht nicht springt. */
+const STRAHL_W = (2 * Math.PI / 18) * 2 / SCHLEIFE_L;
 
 // ---------- Hilfen ----------
 function zufall(saat) { let a = saat >>> 0; return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
@@ -255,10 +271,118 @@ function baueTruhe(stil) {
     for (const sx of [-0.45, 0.45]) { const k = raute(stil, zier, 0.07); k.position.x = sx; aufBogen(k, 1.0, rz, ry, 0.03); inhalt.add(k); }
   }
 
+  if (stil.schleife) baueSchleife(korpus, inhalt, rz, ry);
+
   truhe.traverse(o => { if (o.isMesh && o !== glut && o !== fuge) { o.castShadow = true; o.receiveShadow = true; } });
   return { truhe, korpus, deckel, glut, fuge };
 }
 
+/** Rote Satinschleife: Band vorne über Korpus und Deckel, Schleife oben, Papieranhänger. */
+function baueSchleife(korpus, deckelInhalt, rz, ry) {
+  const { H, T } = MASS;
+  const rot = new THREE.MeshPhysicalMaterial({ color: '#d61f2a', roughness: 0.32, sheen: 1, sheenColor: new THREE.Color('#ff8a8a'), sheenRoughness: 0.4, clearcoat: 0.5, clearcoatRoughness: 0.3, envMapIntensity: 0.9 });
+  const bandB = 0.24;
+  // Korpus: vorne senkrecht (das Schloss sitzt darauf), hinten ebenso.
+  for (const sz of [-1, 1]) { const b = klotz(bandB, H - 0.12, 0.03, rot, 0.012); b.position.set(0, H / 2 + 0.02, sz * (T / 2 + 0.045)); korpus.add(b); }
+  // Deckel: Bogen über die Mitte.
+  const bogen = bogenring(rz + 0.01, ry + 0.01, 0.035, bandB, rot); deckelInhalt.add(bogen);
+  // Schleife oben auf dem Deckel: zwei Schlaufen, Knoten, zwei Enden.
+  const schleife = new THREE.Group();
+  const schlaufe = new THREE.TorusGeometry(0.2, 0.07, 16, 44);
+  for (const s of [-1, 1]) {
+    const m = new THREE.Mesh(schlaufe, rot); m.scale.set(1.3, 0.85, 0.75); m.position.set(s * 0.25, 0.1, 0); m.rotation.set(1.1, s * 0.25, s * -0.3); schleife.add(m);
+    const ende = klotz(0.13, 0.42, 0.03, rot, 0.012); ende.position.set(s * 0.12, 0.02, 0.22); ende.rotation.set(1.25, 0, s * 0.5); schleife.add(ende);
+  }
+  const knoten = new THREE.Mesh(new THREE.SphereGeometry(0.085, 20, 14), rot); knoten.scale.set(1.2, 1.0, 1.0); knoten.position.y = 0.08; schleife.add(knoten);
+  // Anhänger an einer Schnur, schräg nach vorne rechts.
+  const papier = new THREE.MeshStandardMaterial({ map: textur(leinwand(128, 192, (s) => {
+    s.fillStyle = '#f1d9a6'; s.fillRect(0, 0, 128, 192); s.fillStyle = '#d8b878'; for (let i = 0; i < 40; i++) s.fillRect(Math.random() * 128, Math.random() * 192, 2, 2);
+    s.fillStyle = '#c4202a'; s.beginPath(); s.arc(64, 120, 22, 0, Math.PI * 2); s.fill(); s.fillStyle = '#e8484f'; s.beginPath(); s.arc(58, 114, 8, 0, Math.PI * 2); s.fill();
+    s.fillStyle = '#7a5a2a'; s.beginPath(); s.arc(64, 30, 8, 0, Math.PI * 2); s.fill();
+  })), roughness: 0.85, side: THREE.DoubleSide });
+  const anh = new THREE.Mesh(new THREE.PlaneGeometry(0.2, 0.3), papier); anh.position.set(0.42, -0.2, 0.1); anh.rotation.set(0.2, -0.5, -0.35); schleife.add(anh);
+  const schnur = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.36, 6), new THREE.MeshStandardMaterial({ color: '#b89860', roughness: 0.9 }));
+  schnur.position.set(0.24, -0.02, 0.06); schnur.rotation.z = 1.15; schleife.add(schnur);
+  aufBogen(schleife, Math.PI / 2, rz, ry, 0.08); schleife.rotation.x = 0; deckelInhalt.add(schleife);
+}
+
+// ---------- Funde, die einzeln aus der Truhe springen ----------
+/** Puzzleteil (Joker, Teil): Nasen oben und rechts, Kerben unten und links. */
+function puzzleForm(g = 0.5) {
+  const s = new THREE.Shape(); s.moveTo(-g, -g);
+  const kante = (ax, ay, bx, by, nx, ny, vz) => {
+    const L = Math.hypot(bx - ax, by - ay), P = (u, v) => [ax + (bx - ax) * u + nx * v * L * 0.55 * vz, ay + (by - ay) * u + ny * v * L * 0.55 * vz];
+    s.lineTo(...P(0.35, 0));
+    s.bezierCurveTo(...P(0.40, 0.10), ...P(0.28, 0.20), ...P(0.32, 0.34));
+    s.bezierCurveTo(...P(0.36, 0.48), ...P(0.64, 0.48), ...P(0.68, 0.34));
+    s.bezierCurveTo(...P(0.72, 0.20), ...P(0.60, 0.10), ...P(0.65, 0));
+    s.lineTo(bx, by);
+  };
+  kante(-g, -g, g, -g, 0, -1, -1); kante(g, -g, g, g, 1, 0, 1); kante(g, g, -g, g, 0, 1, 1); kante(-g, g, -g, -g, -1, 0, -1);
+  return s;
+}
+function puzzleGeo(tiefe = 0.16, fase = 0.08) {
+  const g = new THREE.ExtrudeGeometry(puzzleForm(), { depth: tiefe, bevelEnabled: true, bevelThickness: fase, bevelSize: fase * 0.85, bevelSegments: 6, curveSegments: 28 });
+  g.translate(-0.132, -0.132, -tiefe / 2); return g;
+}
+function stern3d(a, i, mat, tiefe = 0.03) {
+  const m = new THREE.Mesh(new THREE.ExtrudeGeometry(sternform(a, i), { depth: tiefe, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.018, bevelSegments: 3 }), mat); m.castShadow = true; return m;
+}
+/** Joker: glänzendes Gummi-Puzzleteil mit Stern, Farbe je Seltenheit. */
+function baueJoker(stufe) {
+  const f = new THREE.Color(STUFE[stufe]), gold = stufe === 'legendaer';
+  const mat = new THREE.MeshPhysicalMaterial({ color: f, metalness: gold ? 0.55 : 0.05, roughness: gold ? 0.22 : 0.14, clearcoat: 1, clearcoatRoughness: 0.06, iridescence: gold ? 0.2 : 0.55, iridescenceIOR: 1.6, emissive: f, emissiveIntensity: 0.12, envMapIntensity: 1.6 });
+  const g = new THREE.Group(), stueck = new THREE.Mesh(puzzleGeo(), mat); stueck.castShadow = true; g.add(stueck);
+  const sMat = mat.clone(); sMat.color = f.clone().multiplyScalar(0.72); sMat.emissiveIntensity = 0.05;
+  const st = stern3d(0.27, 0.12, sMat); st.position.set(-0.132, -0.132, 0.135); g.add(st);
+  return g;
+}
+/** Teil: Stoff-Puzzleteil mit heller Naht und Goldstern (wie teil-<stufe>.webp). */
+function baueTeil(stufe) {
+  const f = new THREE.Color(STUFE[stufe]), naht = f.clone().lerp(new THREE.Color('#fff2c8'), 0.75);
+  const T = 512, umfang = 1.7, form = puzzleForm(0.5 * 0.84);
+  const bild = leinwand(T, T, (s) => {
+    s.fillStyle = farbe(STUFE[stufe], 0.95); s.fillRect(0, 0, T, T);
+    const r = zufall(9); for (let i = 0; i < 3000; i++) { s.fillStyle = r() < 0.5 ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.07)'; s.fillRect(r() * T, r() * T, 2, 2); }
+    s.strokeStyle = `#${naht.getHexString()}`; s.lineWidth = 9; s.setLineDash([22, 14]); s.lineCap = 'round'; s.beginPath();
+    form.getPoints(40).forEach((p, i) => { const x = (p.x / umfang + 0.5) * T, y = (1 - (p.y / umfang + 0.5)) * T; i ? s.lineTo(x, y) : s.moveTo(x, y); }); s.closePath(); s.stroke();
+  });
+  const tex = textur(bild); tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping; tex.repeat.set(1 / umfang, 1 / umfang); tex.offset.set(0.5, 0.5);
+  const stoff = { color: '#ffffff', roughness: 0.88, sheen: 1, sheenColor: f.clone().lerp(new THREE.Color('#ffffff'), 0.5), sheenRoughness: 0.5, envMapIntensity: 0.6 };
+  const deckel = new THREE.MeshPhysicalMaterial({ ...stoff, map: tex }), seite = new THREE.MeshPhysicalMaterial({ ...stoff, color: f.clone().multiplyScalar(0.85) });
+  const g = new THREE.Group(), stueck = new THREE.Mesh(puzzleGeo(0.2, 0.1), [deckel, seite]); stueck.castShadow = true; g.add(stueck);
+  const gold = new THREE.MeshStandardMaterial({ color: '#ffcc3a', metalness: 0.8, roughness: 0.28, envMapIntensity: 1.3 });
+  const st = stern3d(0.2, 0.09, gold, 0.04); st.position.set(-0.132, -0.132, 0.18); g.add(st);
+  return g;
+}
+/** Brillant mit Tafel oben; flach schattiert, damit jede Facette blitzt. */
+function brillant(farbe, r) {
+  const p = [new THREE.Vector2(0, -r * 0.95), new THREE.Vector2(r, -r * 0.02), new THREE.Vector2(r, r * 0.07), new THREE.Vector2(r * 0.6, r * 0.42), new THREE.Vector2(0, r * 0.42)];
+  const m = new THREE.Mesh(new THREE.LatheGeometry(p, 10), new THREE.MeshPhysicalMaterial({ color: farbe, metalness: 0, roughness: 0.02, clearcoat: 1, clearcoatRoughness: 0.01, emissive: farbe, emissiveIntensity: 0.32, flatShading: true, envMapIntensity: 3, iridescence: 0.3 }));
+  m.castShadow = true; return m;
+}
+function baueEdelsteine() {
+  const g = new THREE.Group(), gross = brillant('#1e8cff', 0.52); g.add(gross);
+  const kreis = new THREE.Group(); g.add(kreis);
+  for (let i = 0; i < 5; i++) { const k = brillant(['#5cd0ff', '#2a8cff', '#7fe6ff'][i % 3], 0.13); const w = i / 5 * Math.PI * 2; k.position.set(Math.cos(w) * 0.78, Math.sin(i * 2.1) * 0.12, Math.sin(w) * 0.66); k.rotation.set(0.4, w, 0.2); kreis.add(k); }
+  g.userData.kreis = kreis; g.userData.gross = gross; return g;
+}
+/** Leuchtkugel für Funde mit eigenem Bild (Boost, Skin, Tischware): Die App legt das Bild darüber. */
+function baueKugel(stil) {
+  const g = new THREE.Group(), punkt = weichpunkt();
+  const kern = new THREE.Sprite(new THREE.SpriteMaterial({ map: punkt, color: '#ffffff', transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false })); g.add(kern);
+  const hof = new THREE.Sprite(new THREE.SpriteMaterial({ map: punkt, color: stil.licht, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false })); g.add(hof);
+  const kranz = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 3.2), new THREE.MeshBasicMaterial({ map: strahlenbild(), color: stil.licht, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false })); kranz.position.z = -0.4; g.add(kranz);
+  const funken = [], ft = funkelbild();
+  for (let i = 0; i < 16; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: ft, color: i % 2 ? stil.licht : '#ffffff', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false })); s.userData.w = i / 16 * Math.PI * 2 + (i % 3) * 0.13; s.userData.v = 1.4 + (i % 4) * 0.35; g.add(s); funken.push(s); }
+  Object.assign(g.userData, { kern, hof, kranz, funken }); return g;
+}
+function baueDinge(stil, grad) {
+  const d = { muenzen: haufenGruppe(grad), edelsteine: baueEdelsteine(), bild: baueKugel(stil) };
+  for (const st of Object.keys(STUFE)) { d[`joker-${st}`] = baueJoker(st); d[`teil-${st}`] = baueTeil(st); }
+  for (const o of Object.values(d)) { o.visible = false; scene.add(o); }
+  return d;
+}
 
 function baueMuenze(bilder) {
   const g = new THREE.CylinderGeometry(0.15, 0.15, 0.04, 40, 1);
@@ -321,6 +445,7 @@ export function aufbauen(grad, breite = 1080, hoehe = 1920, modus = 'film') {
     const schein = new THREE.Sprite(new THREE.SpriteMaterial({ map: weichpunkt(), color: stil.licht, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false }));
     schein.position.set(0, MASS.H + 0.4, 0.2); schein.scale.set(4, 4, 1); scene.add(schein); welt.schein = schein;
     baueTeilchen(stil);
+    welt.dinge = baueDinge(stil, grad);
   }
 
   // Nachbearbeitung
@@ -386,10 +511,14 @@ function flug(m, t) {
 }
 
 // ---------- Posen ----------
-// „leer" ist „auf" ohne Münzregen: In der neuen Kistenöffnung springen die
-// Funde einzeln aus der Truhe (Karten), und Münzen passten nicht zu jedem
-// Inhalt (Robin, 07.12.2026).
-export const DAUER = { landen: 1.3, warten: 2.0, auf: 2.6, leer: 2.6 };
+// „leer" ist „auf" ohne Münzregen und mit schnellerem Kameraschwenk: Danach
+// springen die Funde einzeln als eigene „raus-…"-Filme aus der Truhe, und
+// Münzen passten nicht zu jedem Inhalt (Robin, 07.12.2026).
+export const DAUER = { landen: 1.3, warten: 2.0, auf: 2.6, leer: 1.6 };
+export const RAUS = ['muenzen', 'edelsteine', 'joker-selten', 'joker-episch', 'joker-legendaer', 'teil-selten', 'teil-episch', 'teil-legendaer', 'bild'];
+for (const a of RAUS) DAUER[`raus-${a}`] = SCHLEIFE[a.split('-')[0]] + SCHLEIFE_L;
+/** Wo der Strahlenkranz am Ende von „leer" steht — dort setzen die Raus-Filme an. */
+const STRAHL_START = DAUER.leer * 0.35;
 const BASIS_Y = -0.24;
 
 function setze(seg, t) {
@@ -413,9 +542,16 @@ function setze(seg, t) {
       y = b < 0.34 ? 0.32 * Math.sin(b / 0.34 * Math.PI) : 0; sy = 1 + 0.2 * f * Math.cos(b * 18); sx = 1 - 0.1 * f * Math.cos(b * 18);
       deckel = -1.85 * (1 - Math.exp(-b * 9) * Math.cos(b * 14));
       glut = 0.85 + 1.6 * Math.exp(-b * 3); fuge = 0; saeule = sanft(b / 0.12) * (0.55 + 0.45 * Math.exp(-b * 2.2)); strahlen = sanft(b / 0.25) * (0.13 + 0.25 * Math.exp(-b * 2.5));
-      schein = 1.1 * Math.exp(-b * 9) + 0.25; bloomS = 0.3 + 0.6 * Math.exp(-b * 6); wackel = 0.08 * Math.exp(-b * 9); nah = sanft((b - 0.35) / 1.1); lochGlut = 2;
+      schein = 1.1 * Math.exp(-b * 9) + 0.25; bloomS = 0.3 + 0.6 * Math.exp(-b * 6); wackel = 0.08 * Math.exp(-b * 9); nah = seg === 'leer' ? sanft((b - 0.1) / 0.85) : sanft((b - 0.35) / 1.1); lochGlut = 2;
       funkT = b; muenzT = seg === 'auf' ? b : -1;
     }
+  } else if (seg.startsWith('raus-')) {
+    // Truhe offen und ruhig wie am Ende von „leer"; beim Herausspringen ein Lichtstoß.
+    const R = SCHLEIFE[seg.slice(5).split('-')[0]];
+    const puls = sanft(t / 0.06) * (1 - sanft((t - 0.08) / Math.min(0.75, R * 0.8)));
+    deckel = -1.85; glut = 0.86 + 1.3 * puls; saeule = 0.56 + 0.35 * puls; strahlen = 0.135 + 0.12 * puls; schein = 0.25 + 0.9 * puls; bloomS = 0.3 + 0.35 * puls; nah = 1; lochGlut = 2;
+    const f = Math.exp(-t * 7) * sanft(t / 0.03); y = t < 0.22 ? 0.1 * Math.sin(t / 0.22 * Math.PI) : 0; sy = 1 + 0.08 * f * Math.cos(t * 20); sx = 1 - 0.04 * f * Math.cos(t * 20); wackel = 0.05 * f;
+    funkT = t * 2.2; muenzT = seg === 'raus-muenzen' ? t : -1;
   }
   const T = W.truhe; T.position.set(px, y, 0); T.scale.set(sx, sy, sx); T.rotation.set(0, ry, rz);
   W.deckel.rotation.x = deckel;
@@ -424,7 +560,7 @@ function setze(seg, t) {
   W.lochMat.emissive.set(s.licht); W.lochMat.emissiveIntensity = lochGlut * 0.9;
   W.innenLicht.intensity = glut * 4.5 + fuge * 1.2;
   W.saeule.material.opacity = saeule * 0.42; W.saeule.scale.set(1, 0.6 + 0.4 * sanft(saeule * 2), 1);
-  W.strahlen.material.opacity = strahlen; W.strahlen.rotation.z = (seg === 'auf' || seg === 'leer' ? t : 0) * 0.35;
+  W.strahlen.material.opacity = strahlen; W.strahlen.rotation.z = seg.startsWith('raus-') ? STRAHL_START + t * STRAHL_W : (seg === 'auf' || seg === 'leer' ? t : 0) * 0.35;
   W.schein.material.opacity = schein * 0.32; W.schein.scale.setScalar(3 + schein * 2.5);
   bloom.strength = bloomS;
   const hoch = y; W.klecks.scale.setScalar(1 / (1 + hoch * 0.35)); W.klecks.material.opacity = 1 / (1 + hoch * 0.8);
@@ -439,10 +575,15 @@ function setze(seg, t) {
   for (const p of W.glitzer) { const d = p.userData; let a = 0;
     if (seg === 'warten') { const ph = (t / DAUER.warten + d.phase) % 1; a = Math.max(0, Math.sin(ph * Math.PI * 2)) ** 6; }
     if ((seg === 'auf' || seg === 'leer') && funkT > 0.5) { const ph = ((funkT - 0.5) / 1.1 + d.phase) % 1; a = Math.max(0, Math.sin(ph * Math.PI * 2)) ** 6 * sanft((2.6 - 0.6 - funkT) / 0.3 + 1); }
-    p.position.set(d.x, d.y + (seg === 'auf' || seg === 'leer' ? 0.4 : 0), d.z); p.scale.setScalar(d.gross * (0.3 + a)); p.material.opacity = a; }
-  // Münzen
-  for (const m of W.muenzen) { const tt = muenzT - m.userData.start; if (muenzT < 0 || tt < 0) { m.visible = false; continue; }
+    if (seg.startsWith('raus-')) { const ph = (((t / SCHLEIFE_L + d.phase) % 1) + 1) % 1; a = Math.max(0, Math.sin(ph * Math.PI * 2)) ** 6; }
+    p.position.set(d.x, d.y + (seg === 'warten' ? 0 : 0.4), d.z); p.scale.setScalar(d.gross * (0.3 + a)); p.material.opacity = a; }
+  // Münzen (im Raus-Film eingefroren, sobald die Schleife beginnt — dann liegen alle)
+  const bisSchleife = seg === 'raus-muenzen' ? SCHLEIFE.muenzen : Infinity;
+  for (const m of W.muenzen) { const tt = Math.min(muenzT, bisSchleife) - m.userData.start; if (muenzT < 0 || tt < 0) { m.visible = false; continue; }
     m.visible = true; const { p, rot } = flug(m, tt); m.position.copy(p); m.rotation.set(rot.x, rot.y, rot.z); }
+  // Funde
+  for (const o of Object.values(W.dinge)) o.visible = false;
+  if (seg.startsWith('raus-')) dingPose(seg.slice(5), t);
   // Kamera
   const r = zufall(Math.floor(t * 60) + 1);
   // Nach dem Aufplatzen schwenkt die Kamera hoch: Die Truhe rutscht nach unten
@@ -451,22 +592,59 @@ function setze(seg, t) {
   kamera.lookAt(0, 1.45 + nah * 0.95, 0);
 }
 
+const zurueck = (u, c = 1.5) => 1 + (c + 1) * (u - 1) ** 3 + c * (u - 1) ** 2;
+/** Flug aus der Truhe zur Schwebestelle; danach eine Schwebe-Schleife mit Periode SCHLEIFE_L. */
+function dingPose(art, t) {
+  const typ = art.split('-')[0], o = welt.dinge[art], R = SCHLEIFE[typ];
+  const t0 = typ === 'muenzen' ? 0.35 : 0, D = 0.62, u = klemme((t - t0) / D);
+  if (t < t0) return;
+  o.visible = true;
+  const ph = Math.PI * 2 * (t - R) / SCHLEIFE_L, e = zurueck(u);
+  const von = new THREE.Vector3(0, MASS.H - 0.15, 0.05);
+  o.position.lerpVectors(von, SCHWEBE, e); o.position.y += Math.sin(Math.PI * u) * 0.35 + 0.06 * Math.sin(ph);
+  const gross = 0.18 + 0.82 * sanft(u / 0.75), wirbel = Math.PI * 4 * (1 - (1 - u) ** 3);
+  if (typ === 'joker' || typ === 'teil') {
+    o.scale.setScalar(1.12 * gross); o.rotation.set(-0.09 + 0.06 * Math.sin(ph + 1), wirbel + 0.32 * Math.sin(ph), 0.1 + 0.05 * Math.sin(ph + 2));
+  } else if (typ === 'edelsteine') {
+    o.scale.setScalar(1.3 * gross); o.rotation.set(0.02, 0.25 * Math.sin(ph), 0.06 * Math.sin(ph + 1));
+    o.userData.gross.rotation.set(0.16, wirbel + (Math.PI * 2 / 10) * (t - R) / SCHLEIFE_L, 0);
+    o.userData.kreis.rotation.y = Math.PI * 2 * (t - R) / SCHLEIFE_L;
+  } else if (typ === 'muenzen') {
+    o.scale.setScalar(1.95 * gross); o.position.y -= 0.12 * gross; o.rotation.set(0.62, wirbel * 0.5 + 0.3 * Math.sin(ph), 0.05 * Math.sin(ph + 1));
+  } else {
+    // Leuchtkugel: steigt auf, platzt bei tp — ab da liegt das Bild der App darüber.
+    const { kern, hof, kranz, funken } = o.userData, tp = 0.68, nach = t - tp;
+    o.scale.setScalar(1); o.rotation.set(0, 0, 0);
+    const k = nach < 0 ? 0.45 + 0.4 * u : 0.85 + 1.1 * sanft(nach / 0.12);
+    kern.scale.setScalar(k); kern.material.opacity = nach < 0 ? 1 : 1 - sanft(nach / 0.35);
+    hof.scale.setScalar(nach < 0 ? 1.0 + 0.6 * u : 2.0 + 0.1 * Math.sin(ph)); hof.material.opacity = nach < 0 ? 0.55 : 0.4 + 0.3 * Math.exp(-nach * 6) * (1 - sanft((nach - 0.5) / 0.1));
+    kranz.material.opacity = nach < 0 ? 0 : 0.34 * sanft(nach / 0.25); kranz.rotation.z = STRAHL_W * (t - R);
+    for (const s of funken) { if (nach < 0 || nach > 0.55) { s.material.opacity = 0; continue; }
+      const r = s.userData.v * nach * (1 - nach * 0.7); s.position.set(Math.cos(s.userData.w) * r, Math.sin(s.userData.w) * r, 0.2); s.scale.setScalar(0.22 * (1 - nach / 0.55) + 0.05); s.material.opacity = 1 - sanft(nach / 0.55); }
+  }
+}
+
 export function bild(seg, t) { setze(seg, t); composer.render(); return renderer.domElement.toDataURL('image/png'); }
+
+/** Münzstapel je Stufe — für das Kartenbild und als schwebender Fund im Raus-Film. */
+function haufenGruppe(grad) {
+  const r = zufall(5 + grad.length);
+  const stapel = { holz: [[0, 0, 4]], bronze: [[-0.18, 0, 5], [0.2, 0.05, 3]], silber: [[-0.25, 0, 6], [0.22, -0.05, 4], [0, 0.25, 3]], tag: [[-0.25, 0, 6], [0.22, -0.05, 4], [0, 0.25, 3]], gold: [[-0.3, 0, 7], [0.28, -0.04, 6], [0, 0.26, 5], [0.05, -0.28, 3]], diamant: [[-0.34, 0, 9], [0.32, -0.04, 7], [0, 0.3, 6], [0.04, -0.3, 4], [-0.2, -0.3, 2]] }[grad];
+  const gruppe = new THREE.Group();
+  for (const [x, z, n] of stapel) for (let i = 0; i < n; i++) { const m = welt.neueMuenze(); m.position.set(x + (r() - 0.5) * 0.03, 0.02 + i * 0.042, z + (r() - 0.5) * 0.03); m.rotation.y = r() * 6; gruppe.add(m); }
+  const lose = { holz: 3, bronze: 4, silber: 6, tag: 6, gold: 8, diamant: 10 }[grad];
+  for (let i = 0; i < lose; i++) { const m = welt.neueMuenze(); const w = r() * Math.PI * 2, d = 0.35 + r() * 0.25; m.position.set(Math.cos(w) * d, 0.06, Math.sin(w) * d * 0.7 + 0.08); m.rotation.set(0.35 + r() * 0.5, r() * 6, (r() - 0.5) * 0.6); gruppe.add(m); }
+  return gruppe;
+}
 
 // Münzhaufen als freigestelltes Bild für die Belohnungskarte.
 export function haufen(grad) {
-  const r = zufall(5 + grad.length), stil = STIL[grad];
-  const stapel = { holz: [[0, 0, 4]], bronze: [[-0.18, 0, 5], [0.2, 0.05, 3]], silber: [[-0.25, 0, 6], [0.22, -0.05, 4], [0, 0.25, 3]], gold: [[-0.3, 0, 7], [0.28, -0.04, 6], [0, 0.26, 5], [0.05, -0.28, 3]], diamant: [[-0.34, 0, 9], [0.32, -0.04, 7], [0, 0.3, 6], [0.04, -0.3, 4], [-0.2, -0.3, 2]] }[grad];
-  const gruppe = new THREE.Group(); scene.add(gruppe);
-  for (const [x, z, n] of stapel) for (let i = 0; i < n; i++) { const m = welt.neueMuenze(); m.position.set(x + (r() - 0.5) * 0.03, 0.02 + i * 0.042, z + (r() - 0.5) * 0.03); m.rotation.y = r() * 6; gruppe.add(m); }
-  const lose = { holz: 3, bronze: 4, silber: 6, gold: 8, diamant: 10 }[grad];
-  for (let i = 0; i < lose; i++) { const m = welt.neueMuenze(); const w = r() * Math.PI * 2, d = 0.35 + r() * 0.25; m.position.set(Math.cos(w) * d, 0.06, Math.sin(w) * d * 0.7 + 0.08); m.rotation.set(0.35 + r() * 0.5, r() * 6, (r() - 0.5) * 0.6); gruppe.add(m); }
-  if (false) for (let i = 0; i < Math.min(5, Math.ceil(stil.steine / 2)); i++) { const e = edelstein(stil.edel, 0.09); const w = 0.5 + i * 1.2; e.position.set(Math.cos(w) * 0.42, 0.1 + (i % 2) * 0.2, Math.sin(w) * 0.3 + 0.12); e.rotation.set(0.5, r() * 6, 0.3); gruppe.add(e); }
+  scene.add(haufenGruppe(grad));
   kamera.fov = 30; kamera.aspect = 1; kamera.updateProjectionMatrix();
   kamera.position.set(0, 1.55, 2.6); kamera.lookAt(0, 0.16, 0);
   welt.klecks.visible = false;
   composer.render(); return renderer.domElement.toDataURL('image/png');
 }
 
-window.truhe = { aufbauen, bild, haufen, DAUER, gpu: () => { const gl = renderer.getContext(); const e = gl.getExtension('WEBGL_debug_renderer_info'); return e ? gl.getParameter(e.UNMASKED_RENDERER_WEBGL) : '?'; } };
+window.truhe = { aufbauen, bild, haufen, DAUER, SCHLEIFE, SCHLEIFE_L, gpu: () => { const gl = renderer.getContext(); const e = gl.getExtension('WEBGL_debug_renderer_info'); return e ? gl.getParameter(e.UNMASKED_RENDERER_WEBGL) : '?'; } };
 window.bereit = true;
