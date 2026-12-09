@@ -1,0 +1,11 @@
+Use your image generation tool to create exactly ONE image. Do not write code, do not edit files.
+
+The attached image is a portrait (2:3) background of a cozy Christmas tavern with a round wooden stage (carved card-suit ornaments, red bows) and a wooden wall shelf below it. It is the center of a game lobby on a phone. On a wide PC monitor it needs to become a wide landscape scene.
+
+Create a WIDE LANDSCAPE image (16:9, the largest landscape size you can produce) that is an outward extension (outpainting) of the attached image:
+- The complete attached composition stays in the exact horizontal center, unchanged: same round stage, same shelf, same size relative to the image height (it fills the full height), same perspective, same warm lantern light and the same painted game-art style.
+- Extend the room to the LEFT and to the RIGHT: more arched windows with falling snow, a second stone fireplace with stockings, wooden barrels, small tables with candles, pine garlands with red bows along the wooden beams, wrapped presents, soft warm glow, dark wooden floor continuing seamlessly.
+- The outer left and right areas should be calm and slightly darker than the center, because buttons and panels will sit on top of them. No bright spots right at the outer edges.
+- No characters, no penguins, no people, no text, no letters, no logos, no UI elements, no frame.
+
+When done, reply with only the file path of the generated image.
