@@ -1,0 +1,4 @@
+Generate ONE image, portrait 1024x1536, and save it. Use the attached image only as a STYLE reference for colors and materials.
+
+Motif: a perfectly top-down, evenly lit view of deep teal-green card table felt filling the whole image edge to edge, soft fine fabric texture, very subtle darker vignette towards the edges. In the very center, very faint and large (about 60% of the width), a compass rose embroidered tone-in-tone in slightly lighter teal thread, barely visible so cards on top stay readable.
+Strict rules: no text, no letters, no numbers, no cardinal direction letters, no objects, no cards, no rim, no frame, no perspective.

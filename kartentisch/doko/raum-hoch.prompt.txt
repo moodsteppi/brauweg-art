@@ -1,0 +1,11 @@
+Generate ONE image, portrait format 1024x1536, and save it. Use the attached image only as a STYLE reference (painterly, warm, rich mobile-game illustration, soft glow, cozy tavern lighting, crisp details). Do not copy its composition, its characters or its cards.
+
+Motif: the interior of a cozy, old German "Stammtisch" pub (Kneipe) where people play Doppelkopf, seen from the seat of a player looking towards the back wall. Warm amber and deep red tones, dark oak beams, plastered walls with wood paneling.
+
+Layout (very important, the image is a background behind a game table that will be drawn ON TOP of the middle):
+- Top 22% of the image: the back wall, richly detailed: two hanging brass oil lamps glowing warmly, a long wooden shelf with pewter and ceramic beer steins, a small round window with night sky, two hanging cloth banners showing a golden club suit symbol (the clover/Kreuz card suit) on dark red cloth, a dartboard, a mounted antique clock. 
+- Middle 56% of the image (from 22% to 78% height, the whole width): calm and dark, low detail, slightly blurred: the dim far end of the room in shadow, dark wood. Nothing important here, it will be covered.
+- Left and right edges (outer 12% each side, full height): wooden posts and beams, a coat rack with a hat, a framed picture of playing cards, warm lamp light on the wood.
+- Bottom 22%: dark wooden floor planks and the backs of two wooden tavern chairs at the far left and far right corners, warm floor light, a beer barrel in one corner.
+
+Strict rules: no text, no letters, no numbers, no logos anywhere. No people, no animals, no penguins, no characters. No playing cards on a table, no table in the middle. Full bleed painting edge to edge, no border, no frame, no vignette text.

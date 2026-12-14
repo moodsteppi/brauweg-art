@@ -1,0 +1,8 @@
+Generate ONE image, square 1024x1024, and save it. Use the attached image only as a STYLE reference for the painting style and the wood/brass materials.
+
+Motif: a perfectly top-down (orthographic, straight from above, no perspective) view of the RIM of a rectangular card table with rounded corners. Only the rim is painted.
+- The rim is a continuous rounded-rectangle frame of uniform thickness, about 8% of the image width, made of polished dark oak with a carved rounded bead on the inner and outer edge, warm highlights, and small decorative brass caps on the four corners. The four straight sides must be perfectly straight and identical in thickness, the wood grain runs along each side.
+- The outer edge of the rim touches the image border with only a 3% margin on all four sides. The corner radius is about 10% of the image width.
+- INSIDE the rim: perfectly flat solid magenta #FF00FF, no texture, no shading, no shadow.
+- OUTSIDE the rim (the thin margin): perfectly flat solid magenta #FF00FF.
+Strict rules: no text, no cards, no objects on the table, no felt, no perspective, no drop shadow onto the magenta.

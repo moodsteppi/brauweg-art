@@ -1,0 +1,8 @@
+Generate ONE image, square 1024x1024, and save it. Use the attached image only as a STYLE reference for the painting style and materials.
+
+Motif: a perfectly top-down (orthographic, straight from above, no perspective) view of the RIM of a rectangular poker table with rounded corners. Only the rim is painted.
+- The rim is a continuous rounded-rectangle frame of uniform thickness, about 9% of the image width: a padded black leather arm rail with soft highlights, and on its inner edge a thin polished gold strip running all the way around. Small gold art-deco caps on the four corners. NO other ornaments and NO stitching patterns: the four straight sides must be completely uniform along their whole length, perfectly straight and identical in thickness.
+- The outer edge of the rim touches the image border with only a 3% margin on all four sides. The corner radius is about 10% of the image width.
+- INSIDE the rim: perfectly flat solid magenta #FF00FF, no texture, no shading, no shadow.
+- OUTSIDE the rim (the thin margin): perfectly flat solid magenta #FF00FF.
+Strict rules: no text, no cards, no chips, no objects on the table, no felt, no perspective, no drop shadow onto the magenta.

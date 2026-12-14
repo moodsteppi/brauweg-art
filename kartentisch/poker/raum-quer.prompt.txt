@@ -1,0 +1,13 @@
+Generate ONE image, landscape format 1536x1024, and save it. Use the attached image only as a STYLE reference (painterly, rich mobile-game illustration, glamorous soft glow, crisp details). Do not copy its composition, its characters or its cards.
+
+Motif: an elegant 1920s art-deco card salon / private casino lounge at night, wide view of the back wall. Color mood: deep crimson velvet, black lacquer, polished gold and brass, warm champagne-colored light, a little emerald green.
+
+Layout (very important, the image is a background behind a game table that will be drawn ON TOP of the center):
+- Top 18%: ornate gold-coffered ceiling with a sparkling crystal chandelier in the center.
+- Back wall band (from 10% to 45% height): heavy crimson velvet curtains with gold tassels, gold art-deco fan and sunburst wall ornaments, a large round mirror with gold frame, two wall sconces.
+- Center (from 30% to 85% height, from 22% to 78% width): calm and dark, low detail: the dim far end of the salon. It will be covered by the table.
+- Left 20% of the image, full height: a small bar counter with a gold espresso machine, crystal glasses and bottles of lemonade (no labels), two bar stools.
+- Right 20% of the image, full height: a tall potted palm, a velvet rope on brass posts, a small round side table with a gramophone.
+- Bottom 15%: dark polished parquet with a gold inlay border.
+
+Strict rules: no text, no letters, no numbers, no logos anywhere. No people, no animals, no penguins, no characters. No table in the center, no playing cards, no chips. Full bleed painting edge to edge, no border, no frame.

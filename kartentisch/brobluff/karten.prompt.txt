@@ -1,0 +1,13 @@
+Generate ONE image, landscape 1536x1024, and save it. Use the attached image only as a STYLE reference (polished 3D storybook game art, glossy, warm light from the top left).
+
+Draw exactly SIX separate illustrations in a grid of 2 rows x 3 columns, each centered in its own cell (each cell 512 x 512) with at least 10% empty space around it, nothing touching:
+Row 1:
+1. A golden royal crown with red and blue gems, glossy.
+2. A teal-blue ship's anchor with a bit of rope wound around it, glossy enamel and brass highlights.
+3. A large faceted violet gemstone (diamond cut), sparkling.
+Row 2:
+4. A joker emblem: a bright orange-red eight-pointed star with a small cheeky jester bell hat on top, glossy.
+5. A round emblem for the back of the cards: dark teal disc with a golden compass rose and a thin twisted rope ring around it.
+6. A small splash of turquoise sea water with droplets flying up and a little white foam (a "plop" splash).
+Background: perfectly flat solid magenta #FF00FF in all cells and between them, no grid lines, no frames, no texture, no shadows on the background.
+Strict rules: no text, no letters, no numbers, no logos.

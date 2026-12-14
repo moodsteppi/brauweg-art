@@ -1,0 +1,9 @@
+Generate ONE image, square 1024x1024, and save it. Use the attached image only as a STYLE reference (painterly, rich mobile-game illustration).
+
+Show exactly four separate objects for a poker table, arranged in a 2x2 grid, each object centered in its own quadrant with lots of empty space around it, nothing touching or overlapping, seen from above at a steep 3/4 angle (as if looking down at a table):
+1. top-left: three small stacks of poker chips in red, black and gold, plain chips without numbers or letters.
+2. top-right: a tall crystal glass of sparkling lemonade with ice and a slice of lemon.
+3. bottom-left: a closed black-and-gold card box (deck box) without any writing.
+4. bottom-right: a small gold dealer button disc, plain, without letters.
+Background: perfectly flat solid magenta #FF00FF everywhere around the objects, no texture, no shading, no cast shadows on the background.
+Strict rules: no text, no letters, no numbers, no logos, no people, no animals.

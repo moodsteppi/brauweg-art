@@ -1,0 +1,9 @@
+Generate ONE image, landscape 1536x1024, and save it. Use the attached image only as a STYLE reference (bright, painterly, glossy mobile-game illustration, soft light from the top left).
+
+Show exactly four separate objects arranged in a 2x2 grid, each centered in its own quadrant with plenty of empty space around it, nothing touching or overlapping, all seen from the front and slightly above (3/4 view):
+1. top-left: a wide, flat ice floe platform, oval, about three times as wide as it is deep, a soft snow rim around the edge, a light blue icy side underneath, calm flat top surface (things will stand on it). Nothing on it.
+2. top-right: an igloo ARCH made of translucent light-blue ice blocks: only the outline of a dome with a very large open front, so you can see straight through it; the inside of the arch is the plain magenta background (completely empty). Snow on top.
+3. bottom-left: a sturdy old wooden fish crate seen from slightly above, closed lid, rope handles, a little snow on the corners, no writing.
+4. bottom-right: a small pyramid of five round snowballs next to a little glossy mud puddle.
+Background: perfectly flat solid magenta #FF00FF everywhere around and inside the objects, no texture, no gradient, no cast shadows on the background.
+Strict rules: no text, no letters, no numbers, no logos, no people, no animals, no penguins.

@@ -1,0 +1,11 @@
+Generate ONE image, portrait format 1024x1536, and save it. Use the attached image only as a STYLE reference (painterly, rich mobile-game illustration, soft glow, crisp details). Do not copy its composition, its characters or its cards.
+
+Motif: the cozy cabin of an old harbor tavern / ship's cabin at night where friends play a quick card game, seen from a player's seat looking towards the back wall. Color mood: deep teal and navy blue walls of painted ship planks, warm brass and copper, honey-colored lantern light, a little sea-green. Clearly maritime and different from a beer pub.
+
+Layout (very important, the image is a background behind a game table that will be drawn ON TOP of the middle):
+- Top 22% of the image: the back wall, richly detailed: two round brass portholes showing a moonlit sea and a lighthouse beam, a hanging brass ship lantern glowing in the center, a coiled rope and a small life ring on the wall, a framed old nautical chart, a ship's wheel mounted on the wall.
+- Middle 56% (from 22% to 78% height, full width): calm and dark, low detail, slightly blurred: the dim far end of the cabin. It will be covered.
+- Left and right edges (outer 12% each side, full height): on the left a wooden shelf with a ship in a bottle, seashells and a brass telescope; on the right wooden crates, a fishing net hanging and a barrel.
+- Bottom 22%: dark wooden deck planks and the backs of two wooden captain's chairs in the far left and far right corners.
+
+Strict rules: no text, no letters, no numbers, no logos anywhere (not on the chart either). No people, no animals, no penguins, no characters. No table in the middle, no playing cards. Full bleed painting edge to edge, no border, no frame.

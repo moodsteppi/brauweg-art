@@ -1,0 +1,9 @@
+Generate ONE image, square 1024x1024, and save it. Use the attached image only as a STYLE reference (painterly, rich mobile-game illustration, magical glow).
+
+Show exactly four separate objects for a card table in a wizard's observatory, arranged in a 2x2 grid, each object centered in its own quadrant with lots of empty space around it, nothing touching or overlapping, seen from above at a steep 3/4 angle (as if looking down at a table):
+1. top-left: a small crystal ball on a golden stand, glowing softly turquoise inside.
+2. top-right: a brass hourglass with glowing golden sand.
+3. bottom-left: a short burning candle in a small silver holder.
+4. bottom-right: a small closed spell book with a violet leather cover and a golden star clasp, no writing.
+Background: perfectly flat solid magenta #FF00FF everywhere around the objects, no texture, no shading, no cast shadows on the background.
+Strict rules: no text, no letters, no numbers, no runes, no logos, no people, no animals.

@@ -1,0 +1,9 @@
+Generate ONE image, square 1024x1024, and save it. Use the attached image only as a STYLE reference (painterly, rich mobile-game illustration).
+
+Show exactly four separate objects for a card table in a ship's cabin, arranged in a 2x2 grid, each object centered in its own quadrant with lots of empty space around it, nothing touching or overlapping, seen from above at a steep 3/4 angle (as if looking down at a table):
+1. top-left: a polished brass ship's compass, open, with a plain compass rose without any letters.
+2. top-right: an enamel mug of hot cocoa with whipped cream.
+3. bottom-left: a small glass bottle with a tiny sailing ship inside, lying on its side.
+4. bottom-right: three seashells and a small starfish.
+Background: perfectly flat solid magenta #FF00FF everywhere around the objects, no texture, no shading, no cast shadows on the background.
+Strict rules: no text, no letters, no numbers, no logos, no people, no animals except the starfish shape.

@@ -1,0 +1,9 @@
+Generate ONE image, square 1024x1024, and save it. Use the attached image only as a STYLE reference (painterly, warm, rich mobile-game illustration).
+
+Show exactly four separate objects for a German pub card table, arranged in a 2x2 grid, each object centered in its own quadrant with lots of empty space around it, nothing touching or overlapping, seen from above at a steep 3/4 angle (as if looking down at a table):
+1. top-left: a glass beer mug (Bierkrug) with golden beer and white foam, with a handle.
+2. top-right: a soft brown Bavarian pretzel lying on a small round wooden board.
+3. bottom-left: a small stack of round cardboard beer coasters, plain cream colored with a simple red ring, no text.
+4. bottom-right: a small polished brass table bell on a wooden base.
+Background: perfectly flat solid magenta #FF00FF everywhere around the objects, no texture, no shading, no cast shadows on the background.
+Strict rules: no text, no letters, no logos, no people, no animals.
